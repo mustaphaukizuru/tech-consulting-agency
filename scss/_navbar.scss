@@ -1,0 +1,87 @@
+// ── Navbar ────────────────────────────────────────
+.navbar-custom {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  padding: 1.1rem 0;
+  transition: all $transition-normal;
+  background: transparent;
+
+  &.scrolled {
+    background: rgba($color-bg, 0.88);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid $color-border;
+    padding: 0.75rem 0;
+  }
+
+  .navbar-brand {
+    font-family: $font-heading;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: $color-text !important;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    .brand-dot {
+      width: 8px; height: 8px;
+      background: $color-accent;
+      border-radius: 50%;
+      box-shadow: 0 0 10px $color-accent;
+      animation: pulse-dot 2s infinite;
+    }
+  }
+
+  .nav-link {
+    color: $color-text-muted !important;
+    font-size: 0.88rem;
+    font-weight: 500;
+    padding: 0.45rem 0.9rem !important;
+    border-radius: $radius-sm;
+    transition: all $transition-fast;
+    position: relative;
+
+    &:hover, &.active {
+      color: $color-text !important;
+      background: rgba(255, 255, 255, 0.05);
+    }
+  }
+
+  .nav-cta {
+    @include btn-base;
+    background: $color-accent;
+    color: #fff !important;
+    padding: 0.55rem 1.3rem !important;
+    font-size: 0.85rem !important;
+    border-radius: $radius-md !important;
+
+    &:hover {
+      background: lighten($color-accent, 8%);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba($color-accent, 0.4);
+    }
+  }
+
+  .navbar-toggler {
+    border: 1px solid $color-border;
+    border-radius: $radius-sm;
+    padding: 0.4rem 0.6rem;
+    color: $color-text;
+
+    &:focus { box-shadow: none; }
+
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28240, 244, 255, 0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+  }
+
+  .navbar-collapse {
+    @include respond-to(lg) { flex-grow: 0; }
+  }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { box-shadow: 0 0 6px $color-accent; }
+  50%       { box-shadow: 0 0 16px $color-accent, 0 0 28px rgba($color-accent, 0.4); }
+}

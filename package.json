@@ -1,0 +1,21 @@
+{
+  "name": "tech-consulting-agency",
+  "version": "1.0.0",
+  "description": "Tech Consulting Portfolio & Agency Site — HTML, CSS, SCSS, JS, Bootstrap, Tailwind, JSON",
+  "author": "Mustapha Ukizuru <hello@mustaphaukizuru.com>",
+  "license": "MIT",
+  "scripts": {
+    "sass:build":  "sass scss/main.scss css/main.css --style=compressed --no-source-map",
+    "sass:watch":  "sass scss/main.scss css/main.css --watch --no-source-map",
+    "sass:dev":    "sass scss/main.scss css/main.css --style=expanded --source-map",
+    "dev":         "npm run sass:watch",
+    "build":       "npm run sass:build",
+    "serve":       "npx http-server . -p 3000 -o",
+    "start":       "concurrently \"npm run sass:watch\" \"npm run serve\""
+  },
+  "devDependencies": {
+    "sass": "^1.69.5",
+    "http-server": "^14.1.1",
+    "concurrently": "^8.2.2"
+  }
+}

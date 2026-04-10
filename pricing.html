@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pricing — UkiTech Consulting</title>
+  <meta name="description" content="Transparent pricing for technology consulting, development, and security services."/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/main.css"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-custom">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-dot"></span> UkiTech</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link active" href="pricing.html">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta ms-2">Get a Free Quote</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="container position-relative">
+    <div class="section-label mx-auto mb-3">Simple & Transparent</div>
+    <h1>Plans That <span class="gradient-text">Fit Your Budget</span></h1>
+    <p>No hidden fees. No lock-in contracts. Pick the plan that matches your current stage — upgrade any time.</p>
+  </div>
+</div>
+
+<!-- Toggle: Monthly / Annual -->
+<div class="text-center mb-2 pb-2">
+  <div class="d-inline-flex align-items-center gap-3" style="background:rgba(255,255,255,.04);border:1px solid rgba(99,120,255,.15);border-radius:99px;padding:.4rem 1.2rem">
+    <span id="toggleMonthly" style="font-size:.875rem;font-weight:600;color:#f0f4ff;cursor:pointer">Monthly</span>
+    <div class="form-check form-switch mb-0">
+      <input class="form-check-input" type="checkbox" id="billingToggle" style="cursor:pointer"/>
+    </div>
+    <span id="toggleAnnual" style="font-size:.875rem;color:#7e8fbe;cursor:pointer">
+      Annual <span class="badge-custom badge-success ms-1">Save 20%</span>
+    </span>
+  </div>
+</div>
+
+<!-- Pricing Cards -->
+<section>
+  <div class="container">
+    <div class="row g-4 align-items-stretch" id="pricingGrid">
+      <div class="col-md-4"><div class="skeleton" style="height:520px"></div></div>
+      <div class="col-md-4"><div class="skeleton" style="height:520px"></div></div>
+      <div class="col-md-4"><div class="skeleton" style="height:520px"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:#0d1526;border-top:1px solid rgba(99,120,255,.12)">
+  <div class="container">
+    <div class="section-header center">
+      <div class="section-label">FAQ</div>
+      <h2>Common <span class="gradient-text">Questions</span></h2>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="accordion" id="faqAccordion" style="--bs-accordion-bg:transparent;--bs-accordion-border-color:rgba(99,120,255,.15);--bs-accordion-color:#f0f4ff;--bs-accordion-btn-color:#f0f4ff;--bs-accordion-btn-bg:transparent;--bs-accordion-active-bg:rgba(99,120,255,.06);--bs-accordion-active-color:#a78bfa">
+
+          <div class="accordion-item reveal" style="border-radius:10px!important;margin-bottom:.75rem;overflow:hidden">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                Can I cancel my subscription at any time?
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" style="color:#7e8fbe;font-size:.9rem">
+                Yes, absolutely. There are no lock-in contracts. You can cancel or downgrade your plan at any time with 30 days' notice. We believe in earning your business every month.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item reveal" style="border-radius:10px!important;margin-bottom:.75rem;overflow:hidden">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                What's included in a consulting session?
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" style="color:#7e8fbe;font-size:.9rem">
+                Each session is a 90-minute deep-dive via video call. We'll review your current tech stack, discuss challenges, and leave you with a written action plan. Sessions are recorded and shared with you.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item reveal" style="border-radius:10px!important;margin-bottom:.75rem;overflow:hidden">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                Do you offer custom pricing for large teams?
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" style="color:#7e8fbe;font-size:.9rem">
+                Yes! For organizations with 50+ employees or multi-project engagements, we offer custom pricing and volume discounts. Contact us and we'll put together a tailored proposal within 48 hours.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item reveal" style="border-radius:10px!important;margin-bottom:.75rem;overflow:hidden">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                Is there a free trial available?
+              </button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" style="color:#7e8fbe;font-size:.9rem">
+                The Professional plan includes a 14-day free trial — no credit card required. You get full access to all features so you can see the value before committing.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item reveal" style="border-radius:10px!important;overflow:hidden">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                What payment methods do you accept?
+              </button>
+            </h2>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" style="color:#7e8fbe;font-size:.9rem">
+                We accept all major credit cards (Visa, Mastercard, Amex), bank transfers, and PayPal. For Enterprise clients in LATAM, we also accept OXXO Pay and SPEI (Mexico).
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-bg"></div>
+    <div class="cta-box reveal">
+      <div class="section-label mx-auto mb-3">Still Deciding?</div>
+      <h2>Let's Find the <span class="gradient-text">Right Plan for You</span></h2>
+      <p>Book a free 20-minute call and we'll recommend the best option based on your specific situation.</p>
+      <a href="contact.html" class="btn-primary-custom">Talk to Us Free →</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-brand"><span class="brand-dot"></span> UkiTech</div>
+        <p class="footer-desc">Technology consulting, digital products, and STEM solutions by Mustapha Ukizuru.</p>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Connect</div>
+        <ul class="footer-links">
+          <li><a href="https://github.com/mustaphaukizuru" target="_blank">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/mustaphaukizuru" target="_blank">LinkedIn</a></li>
+          <li><a href="https://twitter.com/ukizurumustapha" target="_blank">Twitter / X</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 UkiTech. Built by <a href="https://mustaphaukizuru.com">Mustapha Ukizuru</a></span>
+      <span>Made with ❤️ in México 🇲🇽</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/loader.js"></script>
+<script src="js/main.js"></script>
+<script>
+let pricingData = [];
+let isAnnual = false;
+
+function renderPricing() {
+  document.getElementById('pricingGrid').innerHTML = pricingData.map(p => {
+    const price = isAnnual ? Math.round(p.price * 0.8) : p.price;
+    const modified = { ...p, price };
+    return renderPricingCard(modified);
+  }).join('');
+  document.querySelectorAll('.reveal:not(.visible)').forEach(el => {
+    const obs = new IntersectionObserver(e => { e.forEach(en => { if(en.isIntersecting){ en.target.classList.add('visible'); obs.unobserve(en.target); }}); }, { threshold: 0.1 });
+    obs.observe(el);
+  });
+}
+
+(async () => {
+  pricingData = await loadJSON('data/pricing.json') || [];
+  renderPricing();
+})();
+
+document.getElementById('billingToggle').addEventListener('change', function() {
+  isAnnual = this.checked;
+  document.getElementById('toggleMonthly').style.color = isAnnual ? '#7e8fbe' : '#f0f4ff';
+  document.getElementById('toggleAnnual').style.color  = isAnnual ? '#f0f4ff' : '#7e8fbe';
+  renderPricing();
+});
+</script>
+</body>
+</html>

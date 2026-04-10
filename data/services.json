@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "icon": "🧠",
+    "title": "Tech Strategy Consulting",
+    "description": "We help organizations define their technology roadmap, align IT with business goals, and navigate digital transformation with confidence.",
+    "tags": ["Strategy", "Roadmap", "Digital Transformation"],
+    "link": "services.html"
+  },
+  {
+    "id": 2,
+    "icon": "🌐",
+    "title": "Web & App Development",
+    "description": "Custom-built web applications, SaaS platforms, and mobile apps using modern frameworks — React, Spring Boot, Node.js, and more.",
+    "tags": ["React", "Spring Boot", "Node.js"],
+    "link": "services.html"
+  },
+  {
+    "id": 3,
+    "icon": "🔒",
+    "title": "Cybersecurity Audits",
+    "description": "Full security assessments, penetration testing, and compliance reviews to protect your digital infrastructure from modern threats.",
+    "tags": ["Pentesting", "Compliance", "OWASP"],
+    "link": "services.html"
+  },
+  {
+    "id": 4,
+    "icon": "☁️",
+    "title": "Cloud Architecture",
+    "description": "Design and implementation of scalable cloud-native solutions on AWS, GCP, and Azure — from migration to multi-cloud orchestration.",
+    "tags": ["AWS", "Azure", "DevOps"],
+    "link": "services.html"
+  },
+  {
+    "id": 5,
+    "icon": "🎓",
+    "title": "STEM & School Solutions",
+    "description": "EdTech platforms, LMS systems, and digital tools tailored for schools and academic institutions to modernize learning environments.",
+    "tags": ["EdTech", "LMS", "STEM"],
+    "link": "services.html"
+  },
+  {
+    "id": 6,
+    "icon": "📊",
+    "title": "Data & Analytics",
+    "description": "Turn your raw data into actionable insights with custom dashboards, BI tools, and machine learning integrations.",
+    "tags": ["BI", "ML", "Data Pipeline"],
+    "link": "services.html"
+  }
+]
