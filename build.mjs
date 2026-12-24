@@ -1,0 +1,375 @@
+// Writes the six HTML pages from data/*.json. Run: npm run build
+import { readFileSync, writeFileSync } from 'node:fs'
+
+const load = (name) => JSON.parse(readFileSync(new URL(`data/${name}.json`, import.meta.url), 'utf8'))
+const lines = load('services')
+const plans = load('pricing')
+const posts = load('blog')
+const work = load('work')
+
+const SITE = 'https://mustaphaukizuru.github.io/tech-consulting-agency/'
+const BOOK = 'https://mustaphaukizuru.com/book'
+const esc = (s) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;')
+const mxn = (n) => `MX$${n.toLocaleString('en-US')}`
+const usd = (n) => `US$${n.toLocaleString('en-US')}`
+const price = (item) => `<span data-price data-mxn="${mxn(item.mxn)}" data-usd="${usd(item.usd)}">${mxn(item.mxn)}</span>`
+
+const NAV = [
+  ['services', 'Services'],
+  ['pricing', 'Pricing'],
+  ['team', 'About'],
+  ['blog', 'Articles'],
+  ['contact', 'Contact'],
+]
+
+const brand = `<a class="brand" href="index.html" aria-label="Mustapha Ukizuru, home">
+        <img src="assets/img/favicon.svg" alt="" width="40" height="40">
+        <span>Mustapha <b>Ukizuru</b></span>
+      </a>`
+
+const currency = `<div class="currency" role="group" aria-label="Currency">
+          <button type="button" data-currency="mxn" aria-pressed="true">MXN</button>
+          <button type="button" data-currency="usd" aria-pressed="false">USD</button>
+        </div>`
+
+const cta = `
+    <section class="cta">
+      <div class="wrap cta-in">
+        <div>
+          <h2>Tell me what is not working</h2>
+          <p>A free 15-minute call, in English or Spanish. You leave with a clear next step.</p>
+        </div>
+        <a class="btn btn-light" href="${BOOK}">Book a call</a>
+      </div>
+    </section>`
+
+const picture = (item, extra = '') =>
+  `<img src="assets/img/${item.image}.webp" alt="${esc(item.name)} on screen" width="1440" height="900" ${extra}>`
+
+const page = (file, title, description, body, { close = true } = {}) => {
+  const nav = NAV.map(([f, label]) => `<li><a href="${f}.html"${f === file ? ' aria-current="page"' : ''}>${label}</a></li>`).join('\n          ')
+  const url = SITE + (file === 'index' ? '' : `${file}.html`)
+  writeFileSync(new URL(`${file}.html`, import.meta.url), `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(description)}">
+  <meta name="theme-color" content="#420060">
+  <link rel="canonical" href="${url}">
+  <meta property="og:title" content="${esc(title)}">
+  <meta property="og:description" content="${esc(description)}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="${url}">
+  <meta property="og:image" content="${SITE}assets/img/work-platform.webp">
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-in">
+      ${brand}
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav"><span class="menu-label">Menu</span></button>
+      <nav id="nav" aria-label="Main">
+        <ul>
+          ${nav}
+        </ul>
+        <a class="btn" href="${BOOK}">Book a call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">${body}${close ? cta : ''}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-in">
+      <div class="footer-brand">
+        <img src="assets/img/mark-reverse.svg" alt="" width="64" height="64">
+        <p><strong>Mustapha Ukizuru</strong><br>Technology consultant, fractional CTO<br>State of Mexico, and remote</p>
+      </div>
+      <ul aria-label="Pages">
+        ${NAV.map(([f, label]) => `<li><a href="${f}.html">${label}</a></li>`).join('\n        ')}
+      </ul>
+      <ul aria-label="Elsewhere">
+        <li><a href="https://mustaphaukizuru.com">mustaphaukizuru.com</a></li>
+        <li><a href="https://github.com/mustaphaukizuru">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/mustaphaukizuru">LinkedIn</a></li>
+        <li><a href="mailto:hello@mustaphaukizuru.com">hello@mustaphaukizuru.com</a></li>
+      </ul>
+    </div>
+    <div class="wrap footer-end">
+      <p>© 2026 Mustapha Ukizuru</p>
+      <p>Complexity, simplified.</p>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
+`)
+}
+
+const pageHead = (title, lede, extra = '') => `
+    <section class="page-head">
+      <div class="wrap page-head-in">
+        <div>
+          <h1>${title}</h1>
+          <p class="lede">${lede}</p>
+        </div>${extra}
+      </div>
+    </section>`
+
+// Home
+const [lead, ...others] = work
+page('index', 'Mustapha Ukizuru, technology consultant in Mexico', 'Software, cloud and AI for small businesses and schools. You work directly with me, from the first call to delivery.', `
+    <section class="hero">
+      <div class="wrap hero-in">
+        <div class="hero-text">
+          <h1>Technology that works for your business or school</h1>
+          <p class="lede">I plan it, build it and keep it running. You talk to the person who does the work.</p>
+          <div class="actions">
+            <a class="btn btn-main" href="${BOOK}">Book a call</a>
+            <a class="btn btn-quiet" href="#work">See my work</a>
+          </div>
+        </div>
+        <img class="photo" src="assets/img/photo-shop.webp" alt="A shop owner working on a laptop at the counter" width="1600" height="1280" fetchpriority="high">
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Four ways I can help</h2>
+          <a class="more" href="services.html">See all services</a>
+        </div>
+        <div class="lines">
+          ${lines.map((l) => `<a class="line line-${l.color}" href="services.html#${l.slug}">
+            <h3>${esc(l.name)}</h3>
+            <p>${esc(l.tagline)}</p>
+            <span>${l.services.length} services</span>
+          </a>`).join('\n          ')}
+        </div>
+      </div>
+    </section>
+
+    <section class="flush">
+      <div class="wrap">
+        <h2>For small businesses and for schools</h2>
+        <div class="who">
+          <article>
+            <img class="photo" src="assets/img/photo-business.webp" alt="A clothing designer checking orders on a laptop" width="1200" height="800" loading="lazy">
+            <h3>Your business</h3>
+            <p>Answer customers sooner, stop retyping data and keep your systems online.</p>
+            <a class="more" href="pricing.html">See business plans</a>
+          </article>
+          <article>
+            <img class="photo" src="assets/img/photo-school.webp" alt="A teacher helping students with laptops and robotics" width="1200" height="800" loading="lazy">
+            <h3>Your school</h3>
+            <p>Take admissions online, protect family data and train the teachers who use it.</p>
+            <a class="more" href="https://mustaphaukizuru.com/schools">See what I do for schools</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Projects you can open and try</h2>
+          <p>The demos use invented data.</p>
+        </div>
+        <a class="work work-lead" href="${lead.url}">
+          <div class="screen">${picture(lead, 'loading="lazy"')}</div>
+          <div class="work-text">
+            <h3>${esc(lead.name)}</h3>
+            <p>${esc(lead.text)}</p>
+            <p class="stack">${esc(lead.stack)}</p>
+            <span class="more">${lead.action}</span>
+          </div>
+        </a>
+        <div class="work-grid">
+          ${others.map((w) => `<a class="work" href="${w.url}">
+            <div class="screen">${picture(w, 'loading="lazy"')}</div>
+            <div class="work-text">
+              <h3>${esc(w.name)}</h3>
+              <p>${esc(w.text)}</p>
+              <p class="stack">${esc(w.stack)}</p>
+              <span class="more">${w.action}</span>
+            </div>
+          </a>`).join('\n          ')}
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap about">
+        <img class="portrait" src="assets/img/portrait.webp" alt="Mustapha Ukizuru" width="960" height="960" loading="lazy">
+        <div>
+          <h2>One person, from the first call to delivery</h2>
+          <p>I have worked in technology since 2020, most of it inside schools in Rwanda, Ethiopia and Mexico. I have taught the class, run the server room and sat in the leadership meeting.</p>
+          <p>That is why I explain every decision in plain words, and why the price is in writing before I start.</p>
+          <a class="more" href="team.html">Read more about me</a>
+        </div>
+      </div>
+    </section>`)
+
+// Services
+page('services', 'Services | Mustapha Ukizuru', 'IT strategy, AI and automation, cloud, and custom software, with prices shown before the first call.', `${pageHead('Services, with prices shown', 'Pick the closest match. We refine the scope on a free call.', `
+        ${currency}`)}
+    <section class="flush">
+      <div class="wrap">
+        ${lines.map((l) => `<div class="service-line line-${l.color}" id="${l.slug}">
+          <div class="service-intro">
+            <h2>${esc(l.name)}</h2>
+            <p>${esc(l.outcome)}</p>
+          </div>
+          <ul class="services">
+            ${l.services.map((s) => `<li>
+              <a href="https://mustaphaukizuru.com/services/${l.slug}/${s.slug}">
+                <div><h3>${esc(s.name)}</h3><p>${esc(s.description)}</p></div>
+                <p class="when">${esc(s.duration)}</p>
+                <p class="price">${price(s)}<small>${s.model}</small></p>
+              </a>
+            </li>`).join('\n            ')}
+          </ul>
+        </div>`).join('\n        ')}
+        <p class="note">A starting price is the minimum, and your proposal confirms the final one. US dollar prices are estimates at 20 pesos per dollar.</p>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap">
+        <h2>How a project runs</h2>
+        <ol class="steps">
+          <li><h3>Call</h3><p>15 minutes, free. We agree on the problem, the limits and the dates.</p></li>
+          <li><h3>Proposal</h3><p>One document with scope, price and dates, within 3 business days.</p></li>
+          <li><h3>Delivery</h3><p>An update every week, then a handover with documentation and 30 days of support.</p></li>
+        </ol>
+      </div>
+    </section>`)
+
+// Pricing
+page('pricing', 'Monthly plans | Mustapha Ukizuru', 'Three monthly plans for growing companies, with the price of each one shown in pesos and dollars.', `${pageHead('Monthly plans for growing companies', 'For teams that need steady help. Any service can also be bought on its own.', `
+        ${currency}`)}
+    <section class="flush">
+      <div class="wrap">
+        <div class="plans">
+          ${plans.map((p) => `<article class="plan${p.featured ? ' plan-main' : ''}">
+            <h2>${p.name}</h2>
+            <p>${esc(p.summary)}</p>
+            <p class="plan-price">${price(p)}<small>a month, IVA included</small></p>
+            <a class="btn${p.featured ? '' : ' btn-quiet'}" href="${p.cta[1]}">${p.cta[0]}</a>
+            <h3>${p.intro}</h3>
+            <ul>
+              ${p.features.map((f) => `<li>${esc(f)}</li>`).join('\n              ')}
+            </ul>
+          </article>`).join('\n          ')}
+        </div>
+        <p class="note">You pay in Mexican pesos. US dollar prices are estimates at 20 pesos per dollar. Schools and professionals have <a href="https://mustaphaukizuru.com/services">their own plans</a>.</p>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap faq">
+        <h2>Before you decide</h2>
+        <div>
+          <details open><summary>What happens after I write to you?</summary><p>I reply within 1 business day. Then we have a 15-minute call, and you get a written proposal within 3 business days.</p></details>
+          <details><summary>Do you sign an NDA?</summary><p>Yes, before we discuss the scope. Bring your template or use mine.</p></details>
+          <details><summary>Do you work outside Mexico?</summary><p>Yes. I work remotely, and I can visit in Mexico City and the State of Mexico.</p></details>
+          <details><summary>Will I work directly with you?</summary><p>Yes, on every project.</p></details>
+        </div>
+      </div>
+    </section>`)
+
+// About
+page('team', 'About | Mustapha Ukizuru', 'I am a technology consultant from Rwanda, based near Mexico City. I plan, build and run technology for schools and small businesses.', `
+    <section class="page-head">
+      <div class="wrap about about-top">
+        <img class="portrait" src="assets/img/portrait.webp" alt="Mustapha Ukizuru" width="960" height="960" fetchpriority="high">
+        <div>
+          <h1>I'm Mustapha</h1>
+          <p class="lede">I plan, build and run the technology that schools and growing businesses depend on.</p>
+          <p>I like making technology easy for the people who use it. When you hire me, you work with me on every part of the project.</p>
+          <div class="actions">
+            <a class="btn" href="${BOOK}">Book a call</a>
+            <a class="btn btn-quiet" href="https://linkedin.com/in/mustaphaukizuru">See my LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap split">
+        <h2>Four countries, one way of working</h2>
+        <ol class="story">
+          <li><h3>Rwanda</h3><p>I wrote my first programs here and studied Information Technology at the Adventist University of Central Africa.</p></li>
+          <li><h3>Turkey, 2015</h3><p>A scholarship took me to İpek University for a diploma in Turkish.</p></li>
+          <li><h3>Ethiopia, 2021</h3><p>I ran ICT for a large international school in Addis Ababa, from the network to the classroom.</p></li>
+          <li><h3>Mexico, 2022</h3><p>I taught computer science and built the tools the teams at Colegio de Excelencia Raindrop used every day.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap split">
+        <h2>What you can expect</h2>
+        <ul class="expect">
+          <li><h3>The price first</h3><p>You get it in writing before any work starts.</p></li>
+          <li><h3>An honest answer</h3><p>If you don't need the project, I will tell you.</p></li>
+          <li><h3>No commissions</h3><p>I take nothing from vendors, so my advice is only for you.</p></li>
+          <li><h3>Your language</h3><p>I work in English and Spanish. I also speak Turkish and Kinyarwanda.</p></li>
+        </ul>
+      </div>
+    </section>`)
+
+// Articles
+page('blog', 'Articles | Mustapha Ukizuru', 'Practical articles on software costs, cloud bills and technology in schools.', `${pageHead('Articles', 'What things cost, what to check first and what I learned building them.')}
+    <section class="flush">
+      <div class="wrap">
+        <ul class="posts">
+          ${posts.map((p) => `<li><a href="${p.url}">
+            <p class="when">${p.topic}<br>${p.date}</p>
+            <div><h2>${esc(p.title)}</h2><p>${esc(p.excerpt)}</p></div>
+          </a></li>`).join('\n          ')}
+        </ul>
+        <p class="note"><a class="more" href="https://mustaphaukizuru.com/blog">Read every article on my website</a></p>
+      </div>
+    </section>`)
+
+// Contact
+page('contact', 'Contact | Mustapha Ukizuru', 'Write to me or book a free 15-minute call. I reply within 1 business day.', `
+    <section class="page-head">
+      <div class="wrap contact">
+        <div>
+          <h1>Tell me about your project</h1>
+          <p class="lede">I reply within 1 business day, in English or Spanish.</p>
+          <dl>
+            <div><dt>Call</dt><dd><a href="${BOOK}">Book 15 minutes, free</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:hello@mustaphaukizuru.com">hello@mustaphaukizuru.com</a></dd></div>
+            <div><dt>Place</dt><dd>State of Mexico, and remote</dd></div>
+          </dl>
+        </div>
+        <form id="contactForm" class="form">
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="company">Company or school (optional)</label><input id="company" name="company" autocomplete="organization"></div>
+          <div class="field"><label for="service">What do you need?</label>
+            <select id="service" name="service" required>
+              <option value="">Choose one</option>
+              ${lines.map((l) => `<option>${esc(l.name)}</option>`).join('\n              ')}
+              <option>I'm not sure yet</option>
+            </select>
+          </div>
+          <div class="field wide"><label for="message">What is happening now?</label><textarea id="message" name="message" rows="6" required></textarea></div>
+          <div class="wide form-end">
+            <button class="btn" type="submit">Prepare the email</button>
+            <p id="formNote" role="status">This opens your mail app with the message ready. You press send.</p>
+          </div>
+        </form>
+      </div>
+    </section>`, { close: false })

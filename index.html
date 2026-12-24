@@ -1,239 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UkiTech — Technology Consulting & Digital Products</title>
-  <meta name="description" content="Expert technology consulting, web development, cybersecurity, and STEM solutions by Mustapha Ukizuru." />
-  <!-- Bootstrap -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
-  <!-- Custom (compiled SCSS) -->
-  <link rel="stylesheet" href="css/main.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mustapha Ukizuru, technology consultant in Mexico</title>
+  <meta name="description" content="Software, cloud and AI for small businesses and schools. You work directly with me, from the first call to delivery.">
+  <meta name="theme-color" content="#420060">
+  <link rel="canonical" href="https://mustaphaukizuru.github.io/tech-consulting-agency/">
+  <meta property="og:title" content="Mustapha Ukizuru, technology consultant in Mexico">
+  <meta property="og:description" content="Software, cloud and AI for small businesses and schools. You work directly with me, from the first call to delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mustaphaukizuru.github.io/tech-consulting-agency/">
+  <meta property="og:image" content="https://mustaphaukizuru.github.io/tech-consulting-agency/assets/img/work-platform.webp">
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-
-<!-- ── NAVBAR ── -->
-<nav class="navbar navbar-expand-lg navbar-custom">
-  <div class="container">
-    <a class="navbar-brand" href="index.html">
-      <span class="brand-dot"></span> UkiTech
-    </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navMenu">
-      <ul class="navbar-nav mx-auto gap-1">
-        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
-        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
-        <li class="nav-item"><a class="nav-link" href="team.html">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
-        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-      </ul>
-      <a href="contact.html" class="nav-cta ms-2">Get a Free Quote</a>
-    </div>
-  </div>
-</nav>
-
-<!-- ── HERO ── -->
-<section class="hero">
-  <div class="container">
-    <div class="row align-items-center g-5">
-      <div class="col-lg-6 hero-content">
-        <div class="hero-eyebrow">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
-          Available for new projects
-        </div>
-        <h1>We Build <span class="line-accent">Digital Solutions</span> That Scale</h1>
-        <p class="hero-desc">Technology consulting, custom software, cybersecurity, and STEM school platforms — tailored for businesses and institutions ready to grow.</p>
-        <div class="hero-actions">
-          <a href="services.html" class="btn-primary-custom">Explore Services →</a>
-          <a href="contact.html" class="btn-outline-custom">Book a Call</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-item">
-            <div class="stat-number" data-target="50" data-suffix="+">0+</div>
-            <div class="stat-label">Projects Delivered</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number" data-target="30" data-suffix="+">0+</div>
-            <div class="stat-label">Happy Clients</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number" data-target="5" data-suffix="+">0+</div>
-            <div class="stat-label">Years Experience</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Visual card -->
-      <div class="col-lg-6 hero-visual">
-        <div class="orb-1 hero-orb"></div>
-        <div class="orb-2 hero-orb"></div>
-
-        <div class="floating-badge badge-top-right">
-          <div class="badge-icon">🚀</div>
-          <span>New project launched</span>
-        </div>
-        <div class="hero-card-main">
-          <div class="card-header-row">
-            <span class="card-title">Project Health Dashboard</span>
-            <span class="card-status">● All systems go</span>
-          </div>
-
-          <div class="metric-bar">
-            <div class="metric-label"><span>Performance</span><span>98%</span></div>
-            <div class="bar-track"><div class="bar-fill" style="width:98%"></div></div>
-          </div>
-          <div class="metric-bar">
-            <div class="metric-label"><span>Security Score</span><span>94%</span></div>
-            <div class="bar-track"><div class="bar-fill" style="width:94%"></div></div>
-          </div>
-          <div class="metric-bar">
-            <div class="metric-label"><span>Uptime</span><span>99.9%</span></div>
-            <div class="bar-track"><div class="bar-fill" style="width:99.9%"></div></div>
-          </div>
-          <div class="metric-bar">
-            <div class="metric-label"><span>Client Satisfaction</span><span>100%</span></div>
-            <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
-          </div>
-
-          <div class="divider"></div>
-          <div class="d-flex justify-content-between align-items-center" style="font-size:.8rem;color:#7e8fbe">
-            <span>Last updated: just now</span>
-            <span style="color:#22d3a5;font-weight:600">● Live</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── SERVICES PREVIEW ── -->
-<section>
-  <div class="container">
-    <div class="section-header center">
-      <div class="section-label">What We Do</div>
-      <h2>Services Built for <span class="gradient-text">Modern Businesses</span></h2>
-      <p>From strategy to execution — we cover every layer of your digital needs.</p>
-    </div>
-    <div class="row g-4" id="servicesGrid"></div>
-    <div class="text-center mt-5 reveal">
-      <a href="services.html" class="btn-outline-custom">View All Services →</a>
-    </div>
-  </div>
-</section>
-
-<!-- ── STATS ── -->
-<div class="stats-section">
-  <div class="container">
-    <div class="row g-0">
-      <div class="col-6 col-md-3 stat-box">
-        <div class="stat-num" data-target="50" data-suffix="+">0+</div>
-        <div class="stat-lbl">Projects Completed</div>
-      </div>
-      <div class="col-6 col-md-3 stat-box">
-        <div class="stat-num" data-target="30" data-suffix="+">0+</div>
-        <div class="stat-lbl">Satisfied Clients</div>
-      </div>
-      <div class="col-6 col-md-3 stat-box">
-        <div class="stat-num" data-target="12" data-suffix="">0</div>
-        <div class="stat-lbl">Countries Served</div>
-      </div>
-      <div class="col-6 col-md-3 stat-box">
-        <div class="stat-num" data-target="99.9" data-suffix="%">0%</div>
-        <div class="stat-lbl">Uptime SLA</div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ── CTA ── -->
-<section class="cta-section">
-  <div class="container">
-    <div class="cta-bg"></div>
-    <div class="cta-box reveal">
-      <div class="section-label mx-auto mb-3">Let's Work Together</div>
-      <h2>Ready to Build Something <span class="gradient-text">Extraordinary?</span></h2>
-      <p>Whether you need a strategy, a product, or a complete digital transformation — we're ready to help.</p>
-      <div class="d-flex gap-3 justify-content-center flex-wrap">
-        <a href="contact.html" class="btn-primary-custom">Start a Project →</a>
-        <a href="pricing.html" class="btn-outline-custom">View Pricing</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── FOOTER ── -->
-<footer class="footer">
-  <div class="container">
-    <div class="row g-4">
-      <div class="col-lg-4">
-        <div class="footer-brand"><span class="brand-dot"></span> UkiTech</div>
-        <p class="footer-desc">Technology consulting, digital products, and STEM solutions by Mustapha Ukizuru — based in Mexico, serving the world.</p>
-      </div>
-      <div class="col-6 col-lg-2">
-        <div class="footer-heading">Company</div>
-        <ul class="footer-links">
-          <li><a href="index.html">Home</a></li>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a class="brand" href="index.html" aria-label="Mustapha Ukizuru, home">
+        <img src="assets/img/favicon.svg" alt="" width="40" height="40">
+        <span>Mustapha <b>Ukizuru</b></span>
+      </a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav"><span class="menu-label">Menu</span></button>
+      <nav id="nav" aria-label="Main">
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
           <li><a href="team.html">About</a></li>
-          <li><a href="blog.html">Blog</a></li>
+          <li><a href="blog.html">Articles</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-      </div>
-      <div class="col-6 col-lg-2">
-        <div class="footer-heading">Services</div>
-        <ul class="footer-links">
-          <li><a href="services.html">Consulting</a></li>
-          <li><a href="services.html">Development</a></li>
-          <li><a href="services.html">Security</a></li>
-          <li><a href="services.html">Cloud</a></li>
-        </ul>
-      </div>
-      <div class="col-6 col-lg-2">
-        <div class="footer-heading">Connect</div>
-        <ul class="footer-links">
-          <li><a href="https://github.com/mustaphaukizuru" target="_blank">GitHub</a></li>
-          <li><a href="https://linkedin.com/in/mustaphaukizuru" target="_blank">LinkedIn</a></li>
-          <li><a href="https://twitter.com/ukizurumustapha" target="_blank">Twitter / X</a></li>
-          <li><a href="https://mustaphaukizuru.com" target="_blank">Portfolio</a></li>
-        </ul>
-      </div>
-      <div class="col-6 col-lg-2">
-        <div class="footer-heading">Legal</div>
-        <ul class="footer-links">
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Terms of Service</a></li>
-          <li><a href="#">Cookie Policy</a></li>
-        </ul>
-      </div>
+        <a class="btn" href="https://mustaphaukizuru.com/book">Book a call</a>
+      </nav>
     </div>
-    <div class="footer-bottom">
-      <span>© 2025 UkiTech. Built by <a href="https://mustaphaukizuru.com">Mustapha Ukizuru</a></span>
-      <span>Made with ❤️ in México 🇲🇽</span>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-in">
+        <div class="hero-text">
+          <h1>Technology that works for your business or school</h1>
+          <p class="lede">I plan it, build it and keep it running. You talk to the person who does the work.</p>
+          <div class="actions">
+            <a class="btn btn-main" href="https://mustaphaukizuru.com/book">Book a call</a>
+            <a class="btn btn-quiet" href="#work">See my work</a>
+          </div>
+        </div>
+        <img class="photo" src="assets/img/photo-shop.webp" alt="A shop owner working on a laptop at the counter" width="1600" height="1280" fetchpriority="high">
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Four ways I can help</h2>
+          <a class="more" href="services.html">See all services</a>
+        </div>
+        <div class="lines">
+          <a class="line line-violet" href="services.html#it-strategy-consulting">
+            <h3>IT Strategy</h3>
+            <p>Senior advice on what to keep, cut and build next.</p>
+            <span>5 services</span>
+          </a>
+          <a class="line line-gold" href="services.html#ai-automation">
+            <h3>AI and Automation</h3>
+            <p>Assistants and automations that take repetitive work off your team.</p>
+            <span>4 services</span>
+          </a>
+          <a class="line line-azure" href="services.html#cloud-architecture-migration">
+            <h3>Cloud and Infrastructure</h3>
+            <p>Move to the cloud safely and pay less for it.</p>
+            <span>5 services</span>
+          </a>
+          <a class="line line-orchid" href="services.html#digital-product-engineering">
+            <h3>Product Engineering</h3>
+            <p>From prototype to shipped product, kept running after launch.</p>
+            <span>6 services</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="flush">
+      <div class="wrap">
+        <h2>For small businesses and for schools</h2>
+        <div class="who">
+          <article>
+            <img class="photo" src="assets/img/photo-business.webp" alt="A clothing designer checking orders on a laptop" width="1200" height="800" loading="lazy">
+            <h3>Your business</h3>
+            <p>Answer customers sooner, stop retyping data and keep your systems online.</p>
+            <a class="more" href="pricing.html">See business plans</a>
+          </article>
+          <article>
+            <img class="photo" src="assets/img/photo-school.webp" alt="A teacher helping students with laptops and robotics" width="1200" height="800" loading="lazy">
+            <h3>Your school</h3>
+            <p>Take admissions online, protect family data and train the teachers who use it.</p>
+            <a class="more" href="https://mustaphaukizuru.com/schools">See what I do for schools</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Projects you can open and try</h2>
+          <p>The demos use invented data.</p>
+        </div>
+        <a class="work work-lead" href="https://mustaphaukizuru.com">
+          <div class="screen"><img src="assets/img/work-platform.webp" alt="mustaphaukizuru.com on screen" width="1440" height="900" loading="lazy"></div>
+          <div class="work-text">
+            <h3>mustaphaukizuru.com</h3>
+            <p>My own platform: website, store, bookings and client portal, in English and Spanish.</p>
+            <p class="stack">React, Node.js, Prisma, MySQL</p>
+            <span class="more">Visit the site</span>
+          </div>
+        </a>
+        <div class="work-grid">
+          <a class="work" href="https://mustaphaukizuru.github.io/tech-consulting-tool/">
+            <div class="screen"><img src="assets/img/work-consulthub.webp" alt="ConsultHub on screen" width="1440" height="900" loading="lazy"></div>
+            <div class="work-text">
+              <h3>ConsultHub</h3>
+              <p>Clients, projects, tasks and billable hours in one place.</p>
+              <p class="stack">Spring Boot, React, PostgreSQL</p>
+              <span class="more">Open the demo</span>
+            </div>
+          </a>
+          <a class="work" href="https://mustaphaukizuru.github.io/crm-mini-app/">
+            <div class="screen"><img src="assets/img/work-crm.webp" alt="CRM Mini App on screen" width="1440" height="900" loading="lazy"></div>
+            <div class="work-text">
+              <h3>CRM Mini App</h3>
+              <p>Contacts, deals and an email log behind a login.</p>
+              <p class="stack">Django REST, React</p>
+              <span class="more">Open the demo</span>
+            </div>
+          </a>
+          <a class="work" href="https://mustaphaukizuru.github.io/school-it-dashboard/">
+            <div class="screen"><img src="assets/img/work-it.webp" alt="School IT Dashboard on screen" width="1440" height="900" loading="lazy"></div>
+            <div class="work-text">
+              <h3>School IT Dashboard</h3>
+              <p>Devices, support tickets and uptime for a school IT team.</p>
+              <p class="stack">Django REST, React</p>
+              <span class="more">Open the demo</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap about">
+        <img class="portrait" src="assets/img/portrait.webp" alt="Mustapha Ukizuru" width="960" height="960" loading="lazy">
+        <div>
+          <h2>One person, from the first call to delivery</h2>
+          <p>I have worked in technology since 2020, most of it inside schools in Rwanda, Ethiopia and Mexico. I have taught the class, run the server room and sat in the leadership meeting.</p>
+          <p>That is why I explain every decision in plain words, and why the price is in writing before I start.</p>
+          <a class="more" href="team.html">Read more about me</a>
+        </div>
+      </div>
+    </section>
+    <section class="cta">
+      <div class="wrap cta-in">
+        <div>
+          <h2>Tell me what is not working</h2>
+          <p>A free 15-minute call, in English or Spanish. You leave with a clear next step.</p>
+        </div>
+        <a class="btn btn-light" href="https://mustaphaukizuru.com/book">Book a call</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-in">
+      <div class="footer-brand">
+        <img src="assets/img/mark-reverse.svg" alt="" width="64" height="64">
+        <p><strong>Mustapha Ukizuru</strong><br>Technology consultant, fractional CTO<br>State of Mexico, and remote</p>
+      </div>
+      <ul aria-label="Pages">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="team.html">About</a></li>
+        <li><a href="blog.html">Articles</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <ul aria-label="Elsewhere">
+        <li><a href="https://mustaphaukizuru.com">mustaphaukizuru.com</a></li>
+        <li><a href="https://github.com/mustaphaukizuru">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/mustaphaukizuru">LinkedIn</a></li>
+        <li><a href="mailto:hello@mustaphaukizuru.com">hello@mustaphaukizuru.com</a></li>
+      </ul>
     </div>
-  </div>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/loader.js"></script>
-<script src="js/main.js"></script>
-<script>
-(async () => {
-  // Services (first 6)
-  const services = await loadJSON('data/services.json');
-  if (services) {
-    document.getElementById('servicesGrid').innerHTML = services.map(renderServiceCard).join('');
-  }
-
-  // Re-init observers for dynamic content
-  document.querySelectorAll('.reveal:not(.visible)').forEach(el => {
-    const obs = new IntersectionObserver(entries => {
-      entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); } });
-    }, { threshold: 0.1 });
-    obs.observe(el);
-  });
-})();
-</script>
+    <div class="wrap footer-end">
+      <p>© 2026 Mustapha Ukizuru</p>
+      <p>Complexity, simplified.</p>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
 </body>
 </html>

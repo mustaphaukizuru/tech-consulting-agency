@@ -1,56 +1,58 @@
 [
   {
-    "id": 1,
-    "name": "Starter",
-    "price": 499,
-    "period": "mo",
-    "description": "Perfect for small businesses and startups just getting started with digital consulting.",
+    "name": "Basic",
+    "summary": "Brand, website and email, ready to launch",
+    "mxn": 17800,
+    "usd": 890,
     "featured": false,
-    "features": [
-      { "text": "1 consulting session/month", "included": true },
-      { "text": "Tech roadmap review", "included": true },
-      { "text": "Email support", "included": true },
-      { "text": "Basic security audit", "included": true },
-      { "text": "Custom development", "included": false },
-      { "text": "Dedicated consultant", "included": false },
-      { "text": "24/7 priority support", "included": false }
+    "cta": [
+      "Choose Basic",
+      "https://mustaphaukizuru.com/services"
     ],
-    "cta": "Get Started"
+    "intro": "Includes",
+    "features": [
+      "Company website in more than one language",
+      "Brand identity",
+      "Branded email and domain setup",
+      "Contact forms connected to your CRM",
+      "SEO and content plan"
+    ]
   },
   {
-    "id": 2,
-    "name": "Professional",
-    "price": 1299,
-    "period": "mo",
-    "description": "Ideal for growing companies that need regular expert guidance and hands-on support.",
+    "name": "Medium",
+    "summary": "Run sales, support and your team online",
+    "mxn": 37800,
+    "usd": 1890,
     "featured": true,
-    "features": [
-      { "text": "4 consulting sessions/month", "included": true },
-      { "text": "Full tech strategy roadmap", "included": true },
-      { "text": "Priority email & chat support", "included": true },
-      { "text": "Full security audit", "included": true },
-      { "text": "Up to 40hrs custom development", "included": true },
-      { "text": "Dedicated consultant", "included": true },
-      { "text": "24/7 priority support", "included": false }
+    "cta": [
+      "Choose Medium",
+      "https://mustaphaukizuru.com/services"
     ],
-    "cta": "Start Free Trial"
+    "intro": "Everything in Basic, plus",
+    "features": [
+      "File sharing and team intranet",
+      "Single sign-on and MFA",
+      "Cloud hosting with monitored uptime",
+      "Automated backups and recovery steps",
+      "Live business dashboards"
+    ]
   },
   {
-    "id": 3,
-    "name": "Enterprise",
-    "price": 3499,
-    "period": "mo",
-    "description": "Full-service engagement for enterprises needing deep technical partnership and execution.",
+    "name": "Advanced",
+    "summary": "Full operations with one direct contact",
+    "mxn": 70000,
+    "usd": 3500,
     "featured": false,
-    "features": [
-      { "text": "Unlimited consulting sessions", "included": true },
-      { "text": "Enterprise tech strategy", "included": true },
-      { "text": "24/7 priority support", "included": true },
-      { "text": "Quarterly security audits", "included": true },
-      { "text": "Unlimited custom development", "included": true },
-      { "text": "Dedicated senior consultant", "included": true },
-      { "text": "On-site visits available", "included": true }
+    "cta": [
+      "Book a call",
+      "https://mustaphaukizuru.com/book"
     ],
-    "cta": "Contact Sales"
+    "intro": "Everything in Medium, plus",
+    "features": [
+      "Business review and roadmap every quarter",
+      "One direct contact for every request",
+      "4-hour target when production is down, in business hours",
+      "Architecture and strategy hours on demand"
+    ]
   }
 ]

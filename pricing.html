@@ -1,229 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Pricing — UkiTech Consulting</title>
-  <meta name="description" content="Transparent pricing for technology consulting, development, and security services."/>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
-  <link rel="stylesheet" href="css/main.css"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monthly plans | Mustapha Ukizuru</title>
+  <meta name="description" content="Three monthly plans for growing companies, with the price of each one shown in pesos and dollars.">
+  <meta name="theme-color" content="#420060">
+  <link rel="canonical" href="https://mustaphaukizuru.github.io/tech-consulting-agency/pricing.html">
+  <meta property="og:title" content="Monthly plans | Mustapha Ukizuru">
+  <meta property="og:description" content="Three monthly plans for growing companies, with the price of each one shown in pesos and dollars.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mustaphaukizuru.github.io/tech-consulting-agency/pricing.html">
+  <meta property="og:image" content="https://mustaphaukizuru.github.io/tech-consulting-agency/assets/img/work-platform.webp">
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-
-<nav class="navbar navbar-expand-lg navbar-custom">
-  <div class="container">
-    <a class="navbar-brand" href="index.html"><span class="brand-dot"></span> UkiTech</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navMenu">
-      <ul class="navbar-nav mx-auto gap-1">
-        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
-        <li class="nav-item"><a class="nav-link active" href="pricing.html">Pricing</a></li>
-        <li class="nav-item"><a class="nav-link" href="team.html">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
-        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-      </ul>
-      <a href="contact.html" class="nav-cta ms-2">Get a Free Quote</a>
-    </div>
-  </div>
-</nav>
-
-<!-- Page Hero -->
-<div class="page-hero">
-  <div class="page-hero-bg"></div>
-  <div class="container position-relative">
-    <div class="section-label mx-auto mb-3">Simple & Transparent</div>
-    <h1>Plans That <span class="gradient-text">Fit Your Budget</span></h1>
-    <p>No hidden fees. No lock-in contracts. Pick the plan that matches your current stage — upgrade any time.</p>
-  </div>
-</div>
-
-<!-- Toggle: Monthly / Annual -->
-<div class="text-center mb-2 pb-2">
-  <div class="d-inline-flex align-items-center gap-3" style="background:rgba(255,255,255,.04);border:1px solid rgba(99,120,255,.15);border-radius:99px;padding:.4rem 1.2rem">
-    <span id="toggleMonthly" style="font-size:.875rem;font-weight:600;color:#f0f4ff;cursor:pointer">Monthly</span>
-    <div class="form-check form-switch mb-0">
-      <input class="form-check-input" type="checkbox" id="billingToggle" style="cursor:pointer"/>
-    </div>
-    <span id="toggleAnnual" style="font-size:.875rem;color:#7e8fbe;cursor:pointer">
-      Annual <span class="badge-custom badge-success ms-1">Save 20%</span>
-    </span>
-  </div>
-</div>
-
-<!-- Pricing Cards -->
-<section>
-  <div class="container">
-    <div class="row g-4 align-items-stretch" id="pricingGrid">
-      <div class="col-md-4"><div class="skeleton" style="height:520px"></div></div>
-      <div class="col-md-4"><div class="skeleton" style="height:520px"></div></div>
-      <div class="col-md-4"><div class="skeleton" style="height:520px"></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section style="background:#0d1526;border-top:1px solid rgba(99,120,255,.12)">
-  <div class="container">
-    <div class="section-header center">
-      <div class="section-label">FAQ</div>
-      <h2>Common <span class="gradient-text">Questions</span></h2>
-    </div>
-    <div class="row justify-content-center">
-      <div class="col-lg-8">
-        <div class="accordion" id="faqAccordion" style="--bs-accordion-bg:transparent;--bs-accordion-border-color:rgba(99,120,255,.15);--bs-accordion-color:#f0f4ff;--bs-accordion-btn-color:#f0f4ff;--bs-accordion-btn-bg:transparent;--bs-accordion-active-bg:rgba(99,120,255,.06);--bs-accordion-active-color:#a78bfa">
-
-          <div class="accordion-item reveal" style="border-radius:10px!important;margin-bottom:.75rem;overflow:hidden">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
-                Can I cancel my subscription at any time?
-              </button>
-            </h2>
-            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body" style="color:#7e8fbe;font-size:.9rem">
-                Yes, absolutely. There are no lock-in contracts. You can cancel or downgrade your plan at any time with 30 days' notice. We believe in earning your business every month.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item reveal" style="border-radius:10px!important;margin-bottom:.75rem;overflow:hidden">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
-                What's included in a consulting session?
-              </button>
-            </h2>
-            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body" style="color:#7e8fbe;font-size:.9rem">
-                Each session is a 90-minute deep-dive via video call. We'll review your current tech stack, discuss challenges, and leave you with a written action plan. Sessions are recorded and shared with you.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item reveal" style="border-radius:10px!important;margin-bottom:.75rem;overflow:hidden">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
-                Do you offer custom pricing for large teams?
-              </button>
-            </h2>
-            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body" style="color:#7e8fbe;font-size:.9rem">
-                Yes! For organizations with 50+ employees or multi-project engagements, we offer custom pricing and volume discounts. Contact us and we'll put together a tailored proposal within 48 hours.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item reveal" style="border-radius:10px!important;margin-bottom:.75rem;overflow:hidden">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
-                Is there a free trial available?
-              </button>
-            </h2>
-            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body" style="color:#7e8fbe;font-size:.9rem">
-                The Professional plan includes a 14-day free trial — no credit card required. You get full access to all features so you can see the value before committing.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item reveal" style="border-radius:10px!important;overflow:hidden">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
-                What payment methods do you accept?
-              </button>
-            </h2>
-            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body" style="color:#7e8fbe;font-size:.9rem">
-                We accept all major credit cards (Visa, Mastercard, Amex), bank transfers, and PayPal. For Enterprise clients in LATAM, we also accept OXXO Pay and SPEI (Mexico).
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="cta-section">
-  <div class="container">
-    <div class="cta-bg"></div>
-    <div class="cta-box reveal">
-      <div class="section-label mx-auto mb-3">Still Deciding?</div>
-      <h2>Let's Find the <span class="gradient-text">Right Plan for You</span></h2>
-      <p>Book a free 20-minute call and we'll recommend the best option based on your specific situation.</p>
-      <a href="contact.html" class="btn-primary-custom">Talk to Us Free →</a>
-    </div>
-  </div>
-</section>
-
-<!-- Footer -->
-<footer class="footer">
-  <div class="container">
-    <div class="row g-4">
-      <div class="col-lg-4">
-        <div class="footer-brand"><span class="brand-dot"></span> UkiTech</div>
-        <p class="footer-desc">Technology consulting, digital products, and STEM solutions by Mustapha Ukizuru.</p>
-      </div>
-      <div class="col-6 col-lg-2">
-        <div class="footer-heading">Navigation</div>
-        <ul class="footer-links">
-          <li><a href="index.html">Home</a></li>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a class="brand" href="index.html" aria-label="Mustapha Ukizuru, home">
+        <img src="assets/img/favicon.svg" alt="" width="40" height="40">
+        <span>Mustapha <b>Ukizuru</b></span>
+      </a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav"><span class="menu-label">Menu</span></button>
+      <nav id="nav" aria-label="Main">
+        <ul>
           <li><a href="services.html">Services</a></li>
-          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="pricing.html" aria-current="page">Pricing</a></li>
           <li><a href="team.html">About</a></li>
-          <li><a href="blog.html">Blog</a></li>
+          <li><a href="blog.html">Articles</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-      </div>
-      <div class="col-6 col-lg-2">
-        <div class="footer-heading">Connect</div>
-        <ul class="footer-links">
-          <li><a href="https://github.com/mustaphaukizuru" target="_blank">GitHub</a></li>
-          <li><a href="https://linkedin.com/in/mustaphaukizuru" target="_blank">LinkedIn</a></li>
-          <li><a href="https://twitter.com/ukizurumustapha" target="_blank">Twitter / X</a></li>
-        </ul>
-      </div>
+        <a class="btn" href="https://mustaphaukizuru.com/book">Book a call</a>
+      </nav>
     </div>
-    <div class="footer-bottom">
-      <span>© 2025 UkiTech. Built by <a href="https://mustaphaukizuru.com">Mustapha Ukizuru</a></span>
-      <span>Made with ❤️ in México 🇲🇽</span>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap page-head-in">
+        <div>
+          <h1>Monthly plans for growing companies</h1>
+          <p class="lede">For teams that need steady help. Any service can also be bought on its own.</p>
+        </div>
+        <div class="currency" role="group" aria-label="Currency">
+          <button type="button" data-currency="mxn" aria-pressed="true">MXN</button>
+          <button type="button" data-currency="usd" aria-pressed="false">USD</button>
+        </div>
+      </div>
+    </section>
+    <section class="flush">
+      <div class="wrap">
+        <div class="plans">
+          <article class="plan">
+            <h2>Basic</h2>
+            <p>Brand, website and email, ready to launch</p>
+            <p class="plan-price"><span data-price data-mxn="MX$17,800" data-usd="US$890">MX$17,800</span><small>a month, IVA included</small></p>
+            <a class="btn btn-quiet" href="https://mustaphaukizuru.com/services">Choose Basic</a>
+            <h3>Includes</h3>
+            <ul>
+              <li>Company website in more than one language</li>
+              <li>Brand identity</li>
+              <li>Branded email and domain setup</li>
+              <li>Contact forms connected to your CRM</li>
+              <li>SEO and content plan</li>
+            </ul>
+          </article>
+          <article class="plan plan-main">
+            <h2>Medium</h2>
+            <p>Run sales, support and your team online</p>
+            <p class="plan-price"><span data-price data-mxn="MX$37,800" data-usd="US$1,890">MX$37,800</span><small>a month, IVA included</small></p>
+            <a class="btn" href="https://mustaphaukizuru.com/services">Choose Medium</a>
+            <h3>Everything in Basic, plus</h3>
+            <ul>
+              <li>File sharing and team intranet</li>
+              <li>Single sign-on and MFA</li>
+              <li>Cloud hosting with monitored uptime</li>
+              <li>Automated backups and recovery steps</li>
+              <li>Live business dashboards</li>
+            </ul>
+          </article>
+          <article class="plan">
+            <h2>Advanced</h2>
+            <p>Full operations with one direct contact</p>
+            <p class="plan-price"><span data-price data-mxn="MX$70,000" data-usd="US$3,500">MX$70,000</span><small>a month, IVA included</small></p>
+            <a class="btn btn-quiet" href="https://mustaphaukizuru.com/book">Book a call</a>
+            <h3>Everything in Medium, plus</h3>
+            <ul>
+              <li>Business review and roadmap every quarter</li>
+              <li>One direct contact for every request</li>
+              <li>4-hour target when production is down, in business hours</li>
+              <li>Architecture and strategy hours on demand</li>
+            </ul>
+          </article>
+        </div>
+        <p class="note">You pay in Mexican pesos. US dollar prices are estimates at 20 pesos per dollar. Schools and professionals have <a href="https://mustaphaukizuru.com/services">their own plans</a>.</p>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap faq">
+        <h2>Before you decide</h2>
+        <div>
+          <details open><summary>What happens after I write to you?</summary><p>I reply within 1 business day. Then we have a 15-minute call, and you get a written proposal within 3 business days.</p></details>
+          <details><summary>Do you sign an NDA?</summary><p>Yes, before we discuss the scope. Bring your template or use mine.</p></details>
+          <details><summary>Do you work outside Mexico?</summary><p>Yes. I work remotely, and I can visit in Mexico City and the State of Mexico.</p></details>
+          <details><summary>Will I work directly with you?</summary><p>Yes, on every project.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="cta">
+      <div class="wrap cta-in">
+        <div>
+          <h2>Tell me what is not working</h2>
+          <p>A free 15-minute call, in English or Spanish. You leave with a clear next step.</p>
+        </div>
+        <a class="btn btn-light" href="https://mustaphaukizuru.com/book">Book a call</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-in">
+      <div class="footer-brand">
+        <img src="assets/img/mark-reverse.svg" alt="" width="64" height="64">
+        <p><strong>Mustapha Ukizuru</strong><br>Technology consultant, fractional CTO<br>State of Mexico, and remote</p>
+      </div>
+      <ul aria-label="Pages">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="team.html">About</a></li>
+        <li><a href="blog.html">Articles</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <ul aria-label="Elsewhere">
+        <li><a href="https://mustaphaukizuru.com">mustaphaukizuru.com</a></li>
+        <li><a href="https://github.com/mustaphaukizuru">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/mustaphaukizuru">LinkedIn</a></li>
+        <li><a href="mailto:hello@mustaphaukizuru.com">hello@mustaphaukizuru.com</a></li>
+      </ul>
     </div>
-  </div>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/loader.js"></script>
-<script src="js/main.js"></script>
-<script>
-let pricingData = [];
-let isAnnual = false;
-
-function renderPricing() {
-  document.getElementById('pricingGrid').innerHTML = pricingData.map(p => {
-    const price = isAnnual ? Math.round(p.price * 0.8) : p.price;
-    const modified = { ...p, price };
-    return renderPricingCard(modified);
-  }).join('');
-  document.querySelectorAll('.reveal:not(.visible)').forEach(el => {
-    const obs = new IntersectionObserver(e => { e.forEach(en => { if(en.isIntersecting){ en.target.classList.add('visible'); obs.unobserve(en.target); }}); }, { threshold: 0.1 });
-    obs.observe(el);
-  });
-}
-
-(async () => {
-  pricingData = await loadJSON('data/pricing.json') || [];
-  renderPricing();
-})();
-
-document.getElementById('billingToggle').addEventListener('change', function() {
-  isAnnual = this.checked;
-  document.getElementById('toggleMonthly').style.color = isAnnual ? '#7e8fbe' : '#f0f4ff';
-  document.getElementById('toggleAnnual').style.color  = isAnnual ? '#f0f4ff' : '#7e8fbe';
-  renderPricing();
-});
-</script>
+    <div class="wrap footer-end">
+      <p>© 2026 Mustapha Ukizuru</p>
+      <p>Complexity, simplified.</p>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
 </body>
 </html>

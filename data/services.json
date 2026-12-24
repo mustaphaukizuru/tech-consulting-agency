@@ -1,50 +1,218 @@
 [
   {
-    "id": 1,
-    "icon": "🧠",
-    "title": "Tech Strategy Consulting",
-    "description": "We help organizations define their technology roadmap, align IT with business goals, and navigate digital transformation with confidence.",
-    "tags": ["Strategy", "Roadmap", "Digital Transformation"],
-    "link": "services.html"
+    "slug": "it-strategy-consulting",
+    "name": "IT Strategy",
+    "color": "violet",
+    "tagline": "Senior advice on what to keep, cut and build next.",
+    "outcome": "Stop paying for software you don't use. Get a clear roadmap your team can follow.",
+    "services": [
+      {
+        "slug": "software-stack-audit",
+        "name": "Software and License Audit",
+        "description": "Find duplicate licenses and cut the software you don't use.",
+        "duration": "2 to 3 weeks",
+        "model": "Fixed price",
+        "mxn": 15000,
+        "usd": 750
+      },
+      {
+        "slug": "fractional-cto",
+        "name": "Fractional CTO Engagement",
+        "description": "Part-time technical leadership for your roadmap and hiring.",
+        "duration": "Ongoing, 3-month minimum",
+        "model": "A month",
+        "mxn": 15500,
+        "usd": 775
+      },
+      {
+        "slug": "vendor-evaluation-rfp",
+        "name": "IT Vendor Evaluation and RFP",
+        "description": "An independent check that a software quote is fair.",
+        "duration": "3 to 6 weeks",
+        "model": "Starting price",
+        "mxn": 18000,
+        "usd": 900
+      },
+      {
+        "slug": "digital-transformation-roadmap",
+        "name": "Digital Transformation Roadmap",
+        "description": "A staged plan to move from paper and spreadsheets to automated tools.",
+        "duration": "4 to 6 weeks",
+        "model": "Starting price",
+        "mxn": 19000,
+        "usd": 950
+      },
+      {
+        "slug": "compliance-risk-assessment",
+        "name": "Compliance and Risk Assessment",
+        "description": "An architecture audit against Mexican privacy law (LFPDPPP).",
+        "duration": "2 to 3 weeks",
+        "model": "Fixed price",
+        "mxn": 15000,
+        "usd": 750
+      }
+    ]
   },
   {
-    "id": 2,
-    "icon": "🌐",
-    "title": "Web & App Development",
-    "description": "Custom-built web applications, SaaS platforms, and mobile apps using modern frameworks — React, Spring Boot, Node.js, and more.",
-    "tags": ["React", "Spring Boot", "Node.js"],
-    "link": "services.html"
+    "slug": "ai-automation",
+    "name": "AI and Automation",
+    "color": "gold",
+    "tagline": "Assistants and automations that take repetitive work off your team.",
+    "outcome": "Answer customers faster and sync leads automatically. Turn documents into clean data without new hires.",
+    "services": [
+      {
+        "slug": "custom-persona-bots",
+        "name": "Custom AI Assistants and WhatsApp Bots",
+        "description": "AI assistants on WhatsApp or your site that answer and qualify leads.",
+        "duration": "2 to 4 weeks",
+        "model": "Starting price",
+        "mxn": 19000,
+        "usd": 950
+      },
+      {
+        "slug": "cross-platform-api-pipelines",
+        "name": "App Integrations with Make or Zapier",
+        "description": "Connect your tools (payments, Slack, email) with Make or Zapier.",
+        "duration": "1 to 3 weeks",
+        "model": "Starting price",
+        "mxn": 6000,
+        "usd": 300
+      },
+      {
+        "slug": "rag-knowledge-base",
+        "name": "AI Assistant for Your Documents",
+        "description": "Private search over your organization's own documents.",
+        "duration": "4 to 8 weeks",
+        "model": "Starting price",
+        "mxn": 38500,
+        "usd": 1925
+      },
+      {
+        "slug": "data-extraction-workflows",
+        "name": "Automatic Invoice and Document Capture",
+        "description": "Turn PDFs, invoices and forms into clean spreadsheets.",
+        "duration": "2 to 4 weeks",
+        "model": "Starting price",
+        "mxn": 19000,
+        "usd": 950
+      }
+    ]
   },
   {
-    "id": 3,
-    "icon": "🔒",
-    "title": "Cybersecurity Audits",
-    "description": "Full security assessments, penetration testing, and compliance reviews to protect your digital infrastructure from modern threats.",
-    "tags": ["Pentesting", "Compliance", "OWASP"],
-    "link": "services.html"
+    "slug": "cloud-architecture-migration",
+    "name": "Cloud and Infrastructure",
+    "color": "azure",
+    "tagline": "Move to the cloud safely and pay less for it.",
+    "outcome": "Retire the office server and pay only for what you use. Know your backups restore.",
+    "services": [
+      {
+        "slug": "on-premise-to-cloud-migration",
+        "name": "Office Server to Cloud Migration",
+        "description": "Move your office servers to AWS, Azure or GCP, safely.",
+        "duration": "6 to 12 weeks",
+        "model": "Starting price",
+        "mxn": 57500,
+        "usd": 2875
+      },
+      {
+        "slug": "cloud-bill-optimization",
+        "name": "Cloud Cost Reduction",
+        "description": "Right-size servers and stop paying for capacity you never use.",
+        "duration": "1 to 2 weeks",
+        "model": "Fixed price",
+        "mxn": 9000,
+        "usd": 450
+      },
+      {
+        "slug": "disaster-recovery-planning",
+        "name": "Disaster Recovery Planning",
+        "description": "Automated, encrypted backups with failover and a tested restore.",
+        "duration": "2 to 4 weeks",
+        "model": "Starting price",
+        "mxn": 14500,
+        "usd": 725
+      },
+      {
+        "slug": "docker-containerization",
+        "name": "Docker Containerization",
+        "description": "Package older apps in containers for faster deployments.",
+        "duration": "2 to 4 weeks",
+        "model": "Starting price",
+        "mxn": 14500,
+        "usd": 725
+      },
+      {
+        "slug": "zero-trust-security-hardening",
+        "name": "Zero-Trust Access Security and MFA",
+        "description": "MFA, device rules and least-privilege access for remote teams.",
+        "duration": "3 to 5 weeks",
+        "model": "Starting price",
+        "mxn": 21500,
+        "usd": 1075
+      }
+    ]
   },
   {
-    "id": 4,
-    "icon": "☁️",
-    "title": "Cloud Architecture",
-    "description": "Design and implementation of scalable cloud-native solutions on AWS, GCP, and Azure — from migration to multi-cloud orchestration.",
-    "tags": ["AWS", "Azure", "DevOps"],
-    "link": "services.html"
-  },
-  {
-    "id": 5,
-    "icon": "🎓",
-    "title": "STEM & School Solutions",
-    "description": "EdTech platforms, LMS systems, and digital tools tailored for schools and academic institutions to modernize learning environments.",
-    "tags": ["EdTech", "LMS", "STEM"],
-    "link": "services.html"
-  },
-  {
-    "id": 6,
-    "icon": "📊",
-    "title": "Data & Analytics",
-    "description": "Turn your raw data into actionable insights with custom dashboards, BI tools, and machine learning integrations.",
-    "tags": ["BI", "ML", "Data Pipeline"],
-    "link": "services.html"
+    "slug": "digital-product-engineering",
+    "name": "Product Engineering",
+    "color": "orchid",
+    "tagline": "From prototype to shipped product, kept running after launch.",
+    "outcome": "Validate before you build and ship an MVP in weeks. Then keep it patched and improving.",
+    "services": [
+      {
+        "slug": "app-rescue",
+        "name": "App Rescue: Review and First Fix",
+        "description": "I find why your web app fails, fix the first problem and price the rest.",
+        "duration": "3 to 7 days",
+        "model": "Starting price",
+        "mxn": 3480,
+        "usd": 174
+      },
+      {
+        "slug": "ui-ux-wireframing",
+        "name": "UI/UX Design and Clickable Prototypes",
+        "description": "Clickable, high-fidelity prototypes before any backend is written.",
+        "duration": "1 to 2 weeks",
+        "model": "Fixed price",
+        "mxn": 18000,
+        "usd": 900
+      },
+      {
+        "slug": "mvp-web-app-development",
+        "name": "MVP and Web App Development",
+        "description": "A working minimum viable product, built fast on a modern stack.",
+        "duration": "4 to 10 weeks",
+        "model": "Starting price",
+        "mxn": 38500,
+        "usd": 1925
+      },
+      {
+        "slug": "secure-api-design",
+        "name": "Secure API Design and Development",
+        "description": "Fast, documented APIs that connect your business apps.",
+        "duration": "2 to 6 weeks",
+        "model": "Starting price",
+        "mxn": 19000,
+        "usd": 950
+      },
+      {
+        "slug": "ci-cd-pipeline-automation",
+        "name": "Automated Deployments (CI/CD)",
+        "description": "Automated deployments with zero downtime and a rollback.",
+        "duration": "1 to 3 weeks",
+        "model": "Starting price",
+        "mxn": 7000,
+        "usd": 350
+      },
+      {
+        "slug": "managed-maintenance",
+        "name": "Website and App Maintenance",
+        "description": "Monthly fixes, security patches and new feature releases.",
+        "duration": "Monthly, no minimum term",
+        "model": "A month",
+        "mxn": 5000,
+        "usd": 250
+      }
+    ]
   }
 ]

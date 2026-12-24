@@ -1,62 +1,51 @@
 [
   {
-    "id": 1,
-    "emoji": "☁️",
-    "category": "Cloud",
-    "title": "Why Every SME Needs a Cloud Migration Plan in 2025",
-    "excerpt": "Cloud computing is no longer just for big enterprises. We break down the step-by-step approach small and medium businesses can take to migrate safely and affordably.",
-    "date": "March 14, 2025",
-    "readTime": "5 min read",
-    "slug": "#"
+    "title": "From zero to SaaS: shipping mustaphaukizuru.com end to end",
+    "excerpt": "How a one-page portfolio became a store, a client portal and an admin.",
+    "date": "22 April 2026",
+    "topic": "Software",
+    "url": "https://mustaphaukizuru.com/blog/shipping-mustaphaukizuru-com-from-zero-to-saas"
   },
   {
-    "id": 2,
-    "emoji": "🔒",
-    "category": "Security",
-    "title": "The 5 Most Common Security Mistakes Startups Make",
-    "excerpt": "From hardcoded API keys to unpatched dependencies, these are the security vulnerabilities we see most often in startup codebases — and how to fix them fast.",
-    "date": "February 28, 2025",
-    "readTime": "7 min read",
-    "slug": "#"
+    "title": "What a custom web app costs in Mexico",
+    "excerpt": "What sets the price: scope, integrations, user roles and support.",
+    "date": "26 October 2026",
+    "topic": "Software",
+    "url": "https://mustaphaukizuru.com/blog/custom-web-app-cost-mexico"
   },
   {
-    "id": 3,
-    "emoji": "🎓",
-    "category": "EdTech",
-    "title": "Building a STEM Learning Platform: Lessons Learned",
-    "excerpt": "After deploying LMS solutions for 12 schools across Mexico and West Africa, here are the product decisions that made the biggest difference in student outcomes.",
-    "date": "January 20, 2025",
-    "readTime": "9 min read",
-    "slug": "#"
+    "title": "How to reduce your AWS, Azure or Google Cloud bill safely",
+    "excerpt": "Read the bill first, then switch off what you don't use, with a way back.",
+    "date": "October 2026",
+    "topic": "Cloud",
+    "url": "https://mustaphaukizuru.com/blog/reduce-cloud-bill-aws-azure-google-cloud"
   },
   {
-    "id": 4,
-    "emoji": "🤖",
-    "category": "AI & Data",
-    "title": "When to Add AI to Your Product (And When Not To)",
-    "excerpt": "AI integration is tempting but expensive. We share the framework we use to help clients decide whether adding ML to their product is actually worth it.",
-    "date": "January 5, 2025",
-    "readTime": "6 min read",
-    "slug": "#"
+    "title": "What a school website costs in Mexico",
+    "excerpt": "An informational site compared with one that takes admissions.",
+    "date": "26 October 2026",
+    "topic": "Schools",
+    "url": "https://mustaphaukizuru.com/blog/school-website-cost-mexico"
   },
   {
-    "id": 5,
-    "emoji": "🌐",
-    "category": "Web Dev",
-    "title": "Spring Boot + React: The Full-Stack Blueprint We Use for Clients",
-    "excerpt": "We've built over 20 full-stack web apps on this stack. Here's our opinionated guide to project structure, security, and deployment that saves us weeks on every project.",
-    "date": "December 12, 2024",
-    "readTime": "11 min read",
-    "slug": "#"
+    "title": "How to set up online school admissions",
+    "excerpt": "Six steps to launch before the next school cycle.",
+    "date": "26 October 2026",
+    "topic": "Schools",
+    "url": "https://mustaphaukizuru.com/blog/online-school-admissions"
   },
   {
-    "id": 6,
-    "emoji": "📊",
-    "category": "Strategy",
-    "title": "How to Write a Tech Roadmap That Actually Gets Followed",
-    "excerpt": "Most tech roadmaps gather dust. We explain the three-layer model we use to create roadmaps that align leadership, engineering, and budget — and stay relevant.",
-    "date": "November 30, 2024",
-    "readTime": "8 min read",
-    "slug": "#"
+    "title": "A school technology audit checklist in 10 areas",
+    "excerpt": "40 checks and the evidence to ask for in each one.",
+    "date": "27 October 2026",
+    "topic": "Schools",
+    "url": "https://mustaphaukizuru.com/blog/school-it-audit-checklist-10-areas"
+  },
+  {
+    "title": "AI in the classroom: five levels of use for every task",
+    "excerpt": "Label each task with a level and ask for the evidence that fits it.",
+    "date": "27 October 2026",
+    "topic": "Schools",
+    "url": "https://mustaphaukizuru.com/blog/ai-in-the-classroom-five-levels"
   }
 ]
