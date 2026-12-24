@@ -26,7 +26,7 @@
         <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
         <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
-        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">About</a></li>
         <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
@@ -75,11 +75,6 @@
           <div class="badge-icon">🚀</div>
           <span>New project launched</span>
         </div>
-        <div class="floating-badge badge-bottom-left">
-          <div class="badge-icon">⭐</div>
-          <span>5.0 client rating</span>
-        </div>
-
         <div class="hero-card-main">
           <div class="card-header-row">
             <span class="card-title">Project Health Dashboard</span>
@@ -113,11 +108,6 @@
     </div>
   </div>
 </section>
-
-<!-- ── CLIENTS STRIP ── -->
-<div class="clients-strip py-4">
-  <div class="scroll-track" id="clientsTrack"></div>
-</div>
 
 <!-- ── SERVICES PREVIEW ── -->
 <section>
@@ -158,18 +148,6 @@
   </div>
 </div>
 
-<!-- ── TESTIMONIALS ── -->
-<section>
-  <div class="container">
-    <div class="section-header center">
-      <div class="section-label">Testimonials</div>
-      <h2>What Our <span class="gradient-text">Clients Say</span></h2>
-      <p>Real results from real partnerships — across industries and continents.</p>
-    </div>
-    <div class="row g-4" id="testimonialsGrid"></div>
-  </div>
-</section>
-
 <!-- ── CTA ── -->
 <section class="cta-section">
   <div class="container">
@@ -198,7 +176,7 @@
         <div class="footer-heading">Company</div>
         <ul class="footer-links">
           <li><a href="index.html">Home</a></li>
-          <li><a href="team.html">Team</a></li>
+          <li><a href="team.html">About</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -242,25 +220,10 @@
 <script src="js/main.js"></script>
 <script>
 (async () => {
-  // Clients scroll
-  const clients = ['TechCorp','FinanceFlow','AfriPay','EduNext','CloudBase','SecureIT','DataMind','Raindrop College'];
-  const doubled = [...clients,...clients];
-  document.getElementById('clientsTrack').innerHTML = doubled.map(c =>
-    `<div class="client-logo">◆ ${c}</div>`).join('');
-
   // Services (first 6)
   const services = await loadJSON('data/services.json');
   if (services) {
     document.getElementById('servicesGrid').innerHTML = services.map(renderServiceCard).join('');
-    document.querySelectorAll('.reveal').forEach(el => {
-      revealObs && revealObs.observe(el);
-    });
-  }
-
-  // Testimonials
-  const testimonials = await loadJSON('data/testimonials.json');
-  if (testimonials) {
-    document.getElementById('testimonialsGrid').innerHTML = testimonials.map(renderTestimonialCard).join('');
   }
 
   // Re-init observers for dynamic content

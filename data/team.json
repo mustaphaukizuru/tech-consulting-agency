@@ -3,48 +3,12 @@
     "id": 1,
     "initials": "MU",
     "name": "Mustapha Ukizuru",
-    "role": "Founder & Lead Consultant",
-    "bio": "Tech strategist and full-stack developer with a passion for solving complex problems through elegant digital solutions. Building innovative tools for businesses and schools.",
+    "role": "Technology consultant, fractional CTO",
+    "bio": "I plan, build and fix software for small businesses and schools.",
     "socials": {
       "linkedin": "https://linkedin.com/in/mustaphaukizuru",
       "github": "https://github.com/mustaphaukizuru",
       "twitter": "https://twitter.com/ukizurumustapha"
-    }
-  },
-  {
-    "id": 2,
-    "initials": "AS",
-    "name": "Amara Sow",
-    "role": "Cloud Architect",
-    "bio": "AWS Certified Solutions Architect with 8 years of experience designing scalable cloud infrastructure for high-growth startups and enterprise clients across Africa and LATAM.",
-    "socials": {
-      "linkedin": "#",
-      "github": "#",
-      "twitter": "#"
-    }
-  },
-  {
-    "id": 3,
-    "initials": "KR",
-    "name": "Keila Ramírez",
-    "role": "Cybersecurity Lead",
-    "bio": "Ethical hacker and security researcher specializing in penetration testing and compliance frameworks including ISO 27001, SOC 2, and GDPR.",
-    "socials": {
-      "linkedin": "#",
-      "github": "#",
-      "twitter": "#"
-    }
-  },
-  {
-    "id": 4,
-    "initials": "DT",
-    "name": "David Teh",
-    "role": "Data & AI Engineer",
-    "bio": "Machine learning engineer and data architect with expertise in building real-time analytics pipelines and AI-powered decision systems for financial and EdTech clients.",
-    "socials": {
-      "linkedin": "#",
-      "github": "#",
-      "twitter": "#"
     }
   }
 ]

@@ -89,25 +89,6 @@ function renderBlogCard(b) {
     </div>`;
 }
 
-function renderTestimonialCard(t) {
-  const stars = Array(t.stars).fill('★').join('');
-  return `
-    <div class="col-md-6 reveal">
-      <div class="testimonial-card">
-        <div class="stars">${stars}</div>
-        <div class="quote-mark">"</div>
-        <p class="testimonial-text">${t.text}</p>
-        <div class="testimonial-author">
-          <div class="author-avatar">${t.initials}</div>
-          <div>
-            <div class="author-name">${t.author}</div>
-            <div class="author-title">${t.title}</div>
-          </div>
-        </div>
-      </div>
-    </div>`;
-}
-
 function renderSkeletons(container, count, height = '220px') {
   container.innerHTML = Array(count).fill(`
     <div class="col-md-4 mb-4">
@@ -120,19 +101,18 @@ function initContactForm() {
   const form = document.getElementById('contactForm');
   if (!form) return;
 
-  form.addEventListener('submit', async (e) => {
+  // The site has no server, so the form hands a ready email to the visitor's mail app.
+  form.addEventListener('submit', (e) => {
     e.preventDefault();
-    const btn = form.querySelector('[type=submit]');
-    const original = btn.innerHTML;
-    btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Sending…';
-    btn.disabled = true;
-
-    await new Promise(r => setTimeout(r, 1500));
-
-    form.reset();
-    btn.innerHTML = original;
-    btn.disabled = false;
-    showToast('Message sent! We\'ll be in touch within 24 hours.');
+    const data = new FormData(form);
+    const lines = ['name', 'email', 'company', 'phone', 'service', 'budget', 'timeline']
+      .filter(key => data.get(key))
+      .map(key => `${key[0].toUpperCase()}${key.slice(1)}: ${data.get(key)}`);
+    const subject = `${data.get('service')}: ${data.get('name')}`;
+    const body = `${data.get('message')}\n\n${lines.join('\n')}`;
+    window.location.href =
+      `mailto:hello@mustaphaukizuru.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    showToast('Your email is ready. Press send in your mail app.');
   });
 }
 
@@ -141,6 +121,5 @@ window.renderServiceCard = renderServiceCard;
 window.renderPricingCard = renderPricingCard;
 window.renderTeamCard = renderTeamCard;
 window.renderBlogCard = renderBlogCard;
-window.renderTestimonialCard = renderTestimonialCard;
 window.renderSkeletons = renderSkeletons;
 window.initContactForm = initContactForm;

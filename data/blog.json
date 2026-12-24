@@ -5,7 +5,6 @@
     "category": "Cloud",
     "title": "Why Every SME Needs a Cloud Migration Plan in 2025",
     "excerpt": "Cloud computing is no longer just for big enterprises. We break down the step-by-step approach small and medium businesses can take to migrate safely and affordably.",
-    "author": "Mustapha Ukizuru",
     "date": "March 14, 2025",
     "readTime": "5 min read",
     "slug": "#"
@@ -16,7 +15,6 @@
     "category": "Security",
     "title": "The 5 Most Common Security Mistakes Startups Make",
     "excerpt": "From hardcoded API keys to unpatched dependencies, these are the security vulnerabilities we see most often in startup codebases — and how to fix them fast.",
-    "author": "Keila Ramírez",
     "date": "February 28, 2025",
     "readTime": "7 min read",
     "slug": "#"
@@ -27,7 +25,6 @@
     "category": "EdTech",
     "title": "Building a STEM Learning Platform: Lessons Learned",
     "excerpt": "After deploying LMS solutions for 12 schools across Mexico and West Africa, here are the product decisions that made the biggest difference in student outcomes.",
-    "author": "Mustapha Ukizuru",
     "date": "January 20, 2025",
     "readTime": "9 min read",
     "slug": "#"
@@ -38,7 +35,6 @@
     "category": "AI & Data",
     "title": "When to Add AI to Your Product (And When Not To)",
     "excerpt": "AI integration is tempting but expensive. We share the framework we use to help clients decide whether adding ML to their product is actually worth it.",
-    "author": "David Teh",
     "date": "January 5, 2025",
     "readTime": "6 min read",
     "slug": "#"
@@ -49,7 +45,6 @@
     "category": "Web Dev",
     "title": "Spring Boot + React: The Full-Stack Blueprint We Use for Clients",
     "excerpt": "We've built over 20 full-stack web apps on this stack. Here's our opinionated guide to project structure, security, and deployment that saves us weeks on every project.",
-    "author": "Mustapha Ukizuru",
     "date": "December 12, 2024",
     "readTime": "11 min read",
     "slug": "#"
@@ -60,7 +55,6 @@
     "category": "Strategy",
     "title": "How to Write a Tech Roadmap That Actually Gets Followed",
     "excerpt": "Most tech roadmaps gather dust. We explain the three-layer model we use to create roadmaps that align leadership, engineering, and budget — and stay relevant.",
-    "author": "Mustapha Ukizuru",
     "date": "November 30, 2024",
     "readTime": "8 min read",
     "slug": "#"

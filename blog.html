@@ -4,7 +4,7 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Blog — UkiTech Consulting</title>
-  <meta name="description" content="Tech insights, tutorials, and consulting wisdom from the UkiTech team."/>
+  <meta name="description" content="Technology articles and tutorials by Mustapha Ukizuru."/>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
   <link rel="stylesheet" href="css/main.css"/>
 </head>
@@ -21,7 +21,7 @@
         <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
         <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
-        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">About</a></li>
         <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
@@ -93,20 +93,15 @@
   </div>
 </section>
 
-<!-- Newsletter -->
+<!-- More articles -->
 <section style="background:#0d1526;border-top:1px solid rgba(99,120,255,.12)">
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-lg-6 text-center reveal">
-        <div class="section-label mx-auto mb-3">Stay Sharp</div>
-        <h2>Get Weekly <span class="gradient-text">Tech Insights</span></h2>
-        <p class="mb-4">Join 500+ founders and engineers who get our weekly newsletter on cloud, security, and digital strategy.</p>
-        <form id="newsletterForm" class="d-flex gap-2 flex-wrap justify-content-center">
-          <input type="email" class="form-control-custom" placeholder="your@email.com" required
-            style="max-width:300px;flex:1"/>
-          <button type="submit" class="btn-primary-custom">Subscribe →</button>
-        </form>
-        <p style="font-size:.78rem;color:#3d4f7c;margin-top:.75rem">No spam, ever. Unsubscribe in one click.</p>
+        <div class="section-label mx-auto mb-3">Read More</div>
+        <h2>More on <span class="gradient-text">My Website</span></h2>
+        <p class="mb-4">I publish new articles for small businesses and schools on mustaphaukizuru.com.</p>
+        <a href="https://mustaphaukizuru.com/blog" class="btn-primary-custom">Read the blog →</a>
       </div>
     </div>
   </div>
@@ -126,7 +121,7 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="pricing.html">Pricing</a></li>
-          <li><a href="team.html">Team</a></li>
+          <li><a href="team.html">About</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -182,11 +177,6 @@ document.querySelectorAll('.btn-filter').forEach(btn => {
   });
 });
 
-document.getElementById('newsletterForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-  this.reset();
-  showToast('Subscribed! Welcome to the UkiTech newsletter.');
-});
 </script>
 </body>
 </html>

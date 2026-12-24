@@ -16,7 +16,7 @@ A fully responsive, multi-page agency website for a tech consulting brand — bu
 | JavaScript     | DOM rendering, JSON fetch, scroll reveal, counters    |
 | Bootstrap 5    | Grid system, navbar, accordion, responsive utilities  |
 | Tailwind CSS   | Available via CDN for rapid utility overrides         |
-| JSON           | All content data (services, pricing, team, blog, testimonials) |
+| JSON           | All content data (services, pricing, profile, blog) |
 
 ---
 
@@ -28,7 +28,7 @@ tech-consulting-agency/
 ├── services.html           # Services + Process
 ├── pricing.html            # Pricing + FAQ (monthly/annual toggle)
 ├── team.html               # Team + Values
-├── blog.html               # Blog + Category Filter + Newsletter
+├── blog.html               # Blog + Category Filter
 ├── contact.html            # Contact Form
 │
 ├── css/
@@ -50,8 +50,7 @@ tech-consulting-agency/
 ├── data/
 │   ├── services.json       # 6 service entries
 │   ├── pricing.json        # 3 plans with features
-│   ├── team.json           # 4 team members
-│   ├── testimonials.json   # 4 client testimonials
+│   ├── team.json           # Your profile
 │   └── blog.json           # 6 blog posts
 │
 ├── package.json
@@ -102,9 +101,7 @@ npm run build        # Compiles & minifies SCSS to css/main.css
 - **Animated counters** — number tickers on stats sections
 - **Monthly/Annual pricing toggle** — live price recalculation
 - **Blog category filter** — JS-powered instant filtering
-- **Newsletter form** with toast notifications
-- **Contact form** with validation and success feedback
-- **Auto-scrolling client logos strip**
+- **Contact form** that opens a ready email in the visitor's mail app
 - **Mobile-first responsive** — Bootstrap grid + custom breakpoints
 
 ---

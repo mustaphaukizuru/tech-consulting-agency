@@ -21,7 +21,7 @@
         <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
         <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
-        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">About</a></li>
         <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
         <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
       </ul>
@@ -118,38 +118,38 @@
       <div class="col-lg-8 reveal">
         <div class="service-card" style="padding:2.5rem">
           <h3 style="margin-bottom:.5rem">Send a Message</h3>
-          <p style="font-size:.875rem;margin-bottom:2rem">Fill out the form and we'll get back to you within one business day.</p>
+          <p style="font-size:.875rem;margin-bottom:2rem">Fill in the form. It opens a ready email to me in your mail app, and you press send.</p>
 
           <form id="contactForm" class="contact-form">
             <div class="row g-3">
               <div class="col-md-6">
                 <div class="form-group">
-                  <label>Full Name *</label>
-                  <input type="text" class="form-control-custom" placeholder="Mustapha Ukizuru" required/>
+                  <label for="name">Full Name *</label>
+                  <input id="name" name="name" type="text" class="form-control-custom" placeholder="Mustapha Ukizuru" required/>
                 </div>
               </div>
               <div class="col-md-6">
                 <div class="form-group">
-                  <label>Email Address *</label>
-                  <input type="email" class="form-control-custom" placeholder="you@company.com" required/>
+                  <label for="email">Email Address *</label>
+                  <input id="email" name="email" type="email" class="form-control-custom" placeholder="you@company.com" required/>
                 </div>
               </div>
               <div class="col-md-6">
                 <div class="form-group">
-                  <label>Company / Organization</label>
-                  <input type="text" class="form-control-custom" placeholder="Your company name"/>
+                  <label for="company">Company / Organization</label>
+                  <input id="company" name="company" type="text" class="form-control-custom" placeholder="Your company name"/>
                 </div>
               </div>
               <div class="col-md-6">
                 <div class="form-group">
-                  <label>Phone / WhatsApp</label>
-                  <input type="tel" class="form-control-custom" placeholder="+52 55 1234 5678"/>
+                  <label for="phone">Phone / WhatsApp</label>
+                  <input id="phone" name="phone" type="tel" class="form-control-custom" placeholder="+52 55 1234 5678"/>
                 </div>
               </div>
               <div class="col-12">
                 <div class="form-group">
-                  <label>Service Interested In *</label>
-                  <select class="form-control-custom" required>
+                  <label for="service">Service Interested In *</label>
+                  <select id="service" name="service" class="form-control-custom" required>
                     <option value="" disabled selected>Select a service…</option>
                     <option>Tech Strategy Consulting</option>
                     <option>Web & App Development</option>
@@ -163,8 +163,8 @@
               </div>
               <div class="col-md-6">
                 <div class="form-group">
-                  <label>Estimated Budget</label>
-                  <select class="form-control-custom">
+                  <label for="budget">Estimated Budget</label>
+                  <select id="budget" name="budget" class="form-control-custom">
                     <option value="" disabled selected>Select a range…</option>
                     <option>Under $1,000</option>
                     <option>$1,000 – $5,000</option>
@@ -176,8 +176,8 @@
               </div>
               <div class="col-md-6">
                 <div class="form-group">
-                  <label>Timeline</label>
-                  <select class="form-control-custom">
+                  <label for="timeline">Timeline</label>
+                  <select id="timeline" name="timeline" class="form-control-custom">
                     <option value="" disabled selected>When do you need this?</option>
                     <option>ASAP (within 1 week)</option>
                     <option>Within 1 month</option>
@@ -189,15 +189,15 @@
               </div>
               <div class="col-12">
                 <div class="form-group">
-                  <label>Message *</label>
-                  <textarea class="form-control-custom" rows="5"
+                  <label for="message">Message *</label>
+                  <textarea id="message" name="message" class="form-control-custom" rows="5"
                     placeholder="Tell us about your project, challenge, or question. The more detail you share, the faster we can help." required></textarea>
                 </div>
               </div>
               <div class="col-12">
                 <div class="d-flex align-items-center gap-3 flex-wrap">
                   <button type="submit" class="btn-primary-custom">
-                    Send Message →
+                    Open the Email →
                   </button>
                   <span style="font-size:.78rem;color:#3d4f7c">We respond within 24 hours</span>
                 </div>
@@ -225,7 +225,7 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="pricing.html">Pricing</a></li>
-          <li><a href="team.html">Team</a></li>
+          <li><a href="team.html">About</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>

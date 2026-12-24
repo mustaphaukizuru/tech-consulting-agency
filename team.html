@@ -21,7 +21,7 @@
         <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
         <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
-        <li class="nav-item"><a class="nav-link active" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link active" href="team.html">About</a></li>
         <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
@@ -34,19 +34,16 @@
 <div class="page-hero">
   <div class="page-hero-bg"></div>
   <div class="container position-relative">
-    <div class="section-label mx-auto mb-3">The People</div>
-    <h1>Meet Our <span class="gradient-text">Expert Team</span></h1>
-    <p>A lean, focused group of specialists passionate about technology and impact — working across Mexico, Africa, and Southeast Asia.</p>
+    <div class="section-label mx-auto mb-3">Who I Am</div>
+    <h1>You Work <span class="gradient-text">Directly With Me</span></h1>
+    <p>I run UkiTech from Mexico. The person you talk to is the person who does the work.</p>
   </div>
 </div>
 
 <!-- Team Grid -->
 <section>
   <div class="container">
-    <div class="row g-4" id="teamGrid">
-      <div class="col-sm-6 col-lg-3"><div class="skeleton" style="height:340px"></div></div>
-      <div class="col-sm-6 col-lg-3"><div class="skeleton" style="height:340px"></div></div>
-      <div class="col-sm-6 col-lg-3"><div class="skeleton" style="height:340px"></div></div>
+    <div class="row g-4 justify-content-center" id="teamGrid">
       <div class="col-sm-6 col-lg-3"><div class="skeleton" style="height:340px"></div></div>
     </div>
   </div>
@@ -79,33 +76,9 @@
         <div class="service-card text-center">
           <div class="service-icon mx-auto">🌍</div>
           <h3>Global Perspective</h3>
-          <p>Our team spans multiple continents. We bring diverse thinking to every problem we solve.</p>
+          <p>I have lived and worked in Mexico, Ethiopia and Rwanda. I use that experience in every project.</p>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- Testimonials from team perspective -->
-<section>
-  <div class="container">
-    <div class="section-header center">
-      <div class="section-label">Client Love</div>
-      <h2>What People Say <span class="gradient-text">About Us</span></h2>
-    </div>
-    <div class="row g-4" id="testimonialsGrid"></div>
-  </div>
-</section>
-
-<!-- Join the team CTA -->
-<section class="cta-section">
-  <div class="container">
-    <div class="cta-bg"></div>
-    <div class="cta-box reveal">
-      <div class="section-label mx-auto mb-3">We're Hiring</div>
-      <h2>Want to Join the <span class="gradient-text">UkiTech Team?</span></h2>
-      <p>We're always looking for talented engineers, security researchers, and consultants who love solving hard problems.</p>
-      <a href="contact.html" class="btn-primary-custom">Send Your CV →</a>
     </div>
   </div>
 </section>
@@ -124,7 +97,7 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="pricing.html">Pricing</a></li>
-          <li><a href="team.html">Team</a></li>
+          <li><a href="team.html">About</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -150,12 +123,8 @@
 <script src="js/main.js"></script>
 <script>
 (async () => {
-  const [team, testimonials] = await Promise.all([
-    loadJSON('data/team.json'),
-    loadJSON('data/testimonials.json')
-  ]);
+  const team = await loadJSON('data/team.json');
   if (team) document.getElementById('teamGrid').innerHTML = team.map(renderTeamCard).join('');
-  if (testimonials) document.getElementById('testimonialsGrid').innerHTML = testimonials.slice(0,2).map(renderTestimonialCard).join('');
   document.querySelectorAll('.reveal:not(.visible)').forEach(el => {
     const obs = new IntersectionObserver(e => { e.forEach(en => { if(en.isIntersecting){ en.target.classList.add('visible'); obs.unobserve(en.target); }}); }, { threshold: 0.1 });
     obs.observe(el);
