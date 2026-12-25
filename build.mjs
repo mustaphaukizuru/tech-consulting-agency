@@ -22,8 +22,8 @@ const NAV = [
   ['contact', 'Contact'],
 ]
 
-const mark = `<svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M16 8v26a16 16 0 0 0 32 0v-8" fill="none" stroke="currentColor" stroke-width="12"/><circle cx="48" cy="13" r="6.5" fill="var(--dot)"/></svg>`
-const brand = `<a class="brand" href="index.html" aria-label="UkiTech, home">${mark}<span>UkiTech</span></a>`
+const mark = `<svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M7 14.5h22a10 10 0 0 1 10 10V56" fill="none" stroke="currentColor" stroke-width="12"/><path d="M45 8.5h12v12H45z" fill="var(--dot)"/></svg>`
+const brand = `<a class="brand" href="index.html" aria-label="Tramora, home">${mark}<span>Tramora</span></a>`
 const arrow = '<svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
 const currency = `<div class="currency" role="group" aria-label="Currency">
@@ -70,7 +70,7 @@ const page = (file, title, description, body, { close = true } = {}) => {
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <p class="notice">UkiTech is a showcase brand, designed and built by <a href="https://mustaphaukizuru.com">Mustapha Ukizuru</a>.</p>
+  <p class="notice">Tramora is a showcase brand, designed and built by <a href="https://mustaphaukizuru.com">Mustapha Ukizuru</a>.</p>
   <header class="site-header${file === 'index' ? ' on-dark' : ''}">
     <div class="wrap header-in">
       ${brand}
@@ -131,7 +131,7 @@ const art = {
   'cloud-architecture-migration': `<svg viewBox="0 0 320 130" aria-hidden="true"><path class="track" d="M80 65h76M156 65l84-40M156 65h84M156 65l84 40"/><path class="flow" d="M80 65h76l84-40"/><rect class="box" x="24" y="41" width="56" height="48" rx="9"/><circle class="node on" cx="156" cy="65" r="9"/><rect class="box" x="240" y="8" width="56" height="32" rx="8"/><rect class="box" x="240" y="49" width="56" height="32" rx="8"/><rect class="box" x="240" y="90" width="56" height="32" rx="8"/></svg>`,
   'digital-product-engineering': `<div class="pipeline" aria-hidden="true"><span>Design</span><span>Build</span><span>Test</span><span>Live</span></div>`,
 }
-page('index', 'UkiTech | Software, cloud and AI', 'Software, cloud and AI for small businesses and schools. A showcase brand designed and built by Mustapha Ukizuru.', `
+page('index', 'Tramora | Software, cloud and AI', 'Software, cloud and AI for small businesses and schools. A showcase brand designed and built by Mustapha Ukizuru.', `
     <section class="hero">
       <div class="wrap">
         <div class="hero-text">
@@ -211,7 +211,7 @@ page('index', 'UkiTech | Software, cloud and AI', 'Software, cloud and AI for sm
     </section>`)
 
 // Services
-page('services', 'Services | UkiTech', 'IT strategy, AI and automation, cloud, and custom software, with prices shown before the first call.', `${pageHead('Services and prices', 'Pick the closest match. The free call settles the details.', `
+page('services', 'Services | Tramora', 'IT strategy, AI and automation, cloud, and custom software, with prices shown before the first call.', `${pageHead('Services and prices', 'Pick the closest match. The free call settles the details.', `
         ${currency}`)}
     <section class="flush">
       <div class="wrap">
@@ -235,7 +235,7 @@ page('services', 'Services | UkiTech', 'IT strategy, AI and automation, cloud, a
     </section>`)
 
 // Pricing
-page('pricing', 'Monthly plans | UkiTech', 'Three monthly plans for growing companies, with the price of each one shown in pesos and dollars.', `${pageHead('Monthly plans for growing companies', 'For teams that need steady help. Any service can also be bought on its own.', `
+page('pricing', 'Monthly plans | Tramora', 'Three monthly plans for growing companies, with the price of each one shown in pesos and dollars.', `${pageHead('Monthly plans for growing companies', 'For teams that need steady help. Any service can also be bought on its own.', `
         ${currency}`)}
     <section class="flush">
       <div class="wrap">
@@ -268,12 +268,12 @@ page('pricing', 'Monthly plans | UkiTech', 'Three monthly plans for growing comp
     </section>`)
 
 // Studio
-page('team', 'Studio | UkiTech', 'Who is behind UkiTech, and how its logo, colors and type were designed.', `
+page('team', 'Studio | Tramora', 'Who is behind Tramora, and how its logo, colors and type were designed.', `
     <section class="page-head">
       <div class="wrap about">
         <div>
           <h1>One builder behind the brand</h1>
-          <p class="lede">I'm Mustapha Ukizuru. I created UkiTech to show how I design and build a brand, a website and the software behind it.</p>
+          <p class="lede">I'm Mustapha Ukizuru. I created Tramora to show how I design and build a brand, a website and the software behind it.</p>
           <p>I have worked in technology since 2020, most of it inside schools in Rwanda, Ethiopia and Mexico. When you book a call here, you talk to me.</p>
           <div class="actions">
             <a class="btn" href="${BOOK}">Book a call ${arrow}</a>
@@ -286,14 +286,14 @@ page('team', 'Studio | UkiTech', 'Who is behind UkiTech, and how its logo, color
 
     <section class="dark">
       <div class="wrap logo-story">
-        <svg class="blueprint" viewBox="0 0 64 64" role="img" aria-label="The UkiTech symbol on its drawing grid">
-          <g class="grid">${[8, 16, 24, 32, 40, 48, 56].map((n) => `<path d="M${n} 0v64M0 ${n}h64"/>`).join('')}<circle cx="32" cy="34" r="22"/><circle cx="32" cy="34" r="10"/></g>
-          <path d="M16 8v26a16 16 0 0 0 32 0v-8" fill="none" stroke="#fff" stroke-width="12"/><circle cx="48" cy="13" r="6.500" fill="#2fe0b0"/>
+        <svg class="blueprint" viewBox="0 0 64 64" role="img" aria-label="The Tramora symbol on its drawing grid">
+          <g class="grid">${[8, 16, 24, 32, 40, 48, 56].map((n) => `<path d="M${n} 0v64M0 ${n}h64"/>`).join('')}<circle cx="29" cy="24.5" r="16"/><circle cx="29" cy="24.5" r="4"/></g>
+          <path d="M7 14.500h22a10 10 0 0 1 10 10V56" fill="none" stroke="#fff" stroke-width="12"/><path d="M45 8.500h12v12H45z" fill="#2fe0b0"/>
         </svg>
         <div>
-          <h2>A U that is also an i</h2>
-          <p>The right side of the U stops short and gets a dot. You read U and i, the start of the name.</p>
-          <p>The dot is the signal light: something is connected and working. It is the only place the mark uses color.</p>
+          <h2>One thread, one signal</h2>
+          <p>Trama is Spanish for the thread that crosses a fabric and holds it together. Good software does that for a business: it joins the parts.</p>
+          <p>In the symbol, a thread turns to draw a T. The small square completes the letter and works as a signal light. It is the only place the mark uses color.</p>
         </div>
       </div>
     </section>
@@ -314,7 +314,7 @@ page('team', 'Studio | UkiTech', 'Who is behind UkiTech, and how its logo, color
     </section>`)
 
 // Articles
-page('blog', 'Articles | UkiTech', 'Practical articles on software costs, cloud bills and technology in schools.', `${pageHead('Articles', 'What things cost, what to check first and what I learned building them. By Mustapha Ukizuru.')}
+page('blog', 'Articles | Tramora', 'Practical articles on software costs, cloud bills and technology in schools.', `${pageHead('Articles', 'What things cost, what to check first and what I learned building them. By Mustapha Ukizuru.')}
     <section class="flush">
       <div class="wrap">
         <ul class="posts">
@@ -328,7 +328,7 @@ page('blog', 'Articles | UkiTech', 'Practical articles on software costs, cloud 
     </section>`)
 
 // Contact
-page('contact', 'Contact | UkiTech', 'Write to me or book a free 15-minute call. I reply within 1 business day.', `
+page('contact', 'Contact | Tramora', 'Write to me or book a free 15-minute call. I reply within 1 business day.', `
     <section class="page-head">
       <div class="wrap contact">
         <div>

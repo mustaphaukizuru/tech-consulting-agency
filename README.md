@@ -1,16 +1,17 @@
-# UkiTech
+# Tramora
 
 A showcase brand and six-page website for a technology agency. I designed the logo, colors, type and pages, and built everything here.
 
 **[Open the live site](https://mustaphaukizuru.github.io/tech-consulting-agency/)**
 
-UkiTech is a sample brand, so it has no invented clients, reviews or team. The services, prices and projects are mine: see [mustaphaukizuru.com](https://mustaphaukizuru.com).
+Tramora is a sample brand, so it has no invented clients, reviews or team. The services, prices and projects are mine: see [mustaphaukizuru.com](https://mustaphaukizuru.com).
 
-![The UkiTech symbol](assets/img/ukitech-mark.svg)
+![The Tramora symbol](assets/img/tramora-mark.svg)
 
 ## The brand
 
-- **Symbol:** a U whose right side stops short and gets a dot, so it also reads as an i. The dot is a signal light.
+- **Name:** from trama, the thread that crosses a fabric and holds it together
+- **Symbol:** a thread that turns to draw a T, with a small square as a signal light
 - **Color:** 60% white and mist, 30% night blue, 10% blue and mint
 - **Type:** Bricolage Grotesque for headings, Hanken Grotesk for text
 
@@ -42,6 +43,6 @@ npm run serve
 
 ## Rights
 
-The code is under the MIT license. My name, my portrait and the UkiTech logo are not. The photos of the shop and the classroom are licensed from Freepik, so please don't reuse them from here. Both fonts are under the SIL Open Font License.
+The code is under the MIT license. My name, my portrait and the Tramora logo are not. The photos of the shop and the classroom are licensed from Freepik, so please don't reuse them from here. Both fonts are under the SIL Open Font License.
 
 Built by **Mustapha Ukizuru**. [Website](https://mustaphaukizuru.com) · [LinkedIn](https://linkedin.com/in/mustaphaukizuru)
