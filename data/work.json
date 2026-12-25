@@ -1,19 +1,12 @@
 [
   {
-    "name": "mustaphaukizuru.com",
-    "image": "work-platform",
-    "text": "My own platform: website, store, bookings and client portal, in English and Spanish.",
-    "stack": "React, Node.js, Prisma, MySQL",
-    "url": "https://mustaphaukizuru.com",
-    "action": "Visit the site"
-  },
-  {
     "name": "ConsultHub",
     "image": "work-consulthub",
     "text": "Clients, projects, tasks and billable hours in one place.",
     "stack": "Spring Boot, React, PostgreSQL",
     "url": "https://mustaphaukizuru.github.io/tech-consulting-tool/",
-    "action": "Open the demo"
+    "action": "Open the demo",
+    "tab": "Project tracking"
   },
   {
     "name": "CRM Mini App",
@@ -21,7 +14,8 @@
     "text": "Contacts, deals and an email log behind a login.",
     "stack": "Django REST, React",
     "url": "https://mustaphaukizuru.github.io/crm-mini-app/",
-    "action": "Open the demo"
+    "action": "Open the demo",
+    "tab": "Sales pipeline"
   },
   {
     "name": "School IT Dashboard",
@@ -29,6 +23,16 @@
     "text": "Devices, support tickets and uptime for a school IT team.",
     "stack": "Django REST, React",
     "url": "https://mustaphaukizuru.github.io/school-it-dashboard/",
-    "action": "Open the demo"
+    "action": "Open the demo",
+    "tab": "School IT"
+  },
+  {
+    "name": "mustaphaukizuru.com",
+    "image": "work-platform",
+    "text": "A website, store, booking system and client portal, in English and Spanish.",
+    "stack": "React, Node.js, Prisma, MySQL",
+    "url": "https://mustaphaukizuru.com",
+    "action": "Visit the site",
+    "tab": "Website and store"
   }
 ]

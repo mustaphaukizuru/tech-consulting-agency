@@ -3,35 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mustapha Ukizuru, technology consultant in Mexico</title>
-  <meta name="description" content="Software, cloud and AI for small businesses and schools. You work directly with me, from the first call to delivery.">
-  <meta name="theme-color" content="#420060">
+  <title>UkiTech | Software, cloud and AI</title>
+  <meta name="description" content="Software, cloud and AI for small businesses and schools. A showcase brand designed and built by Mustapha Ukizuru.">
+  <meta name="theme-color" content="#0b1224">
   <link rel="canonical" href="https://mustaphaukizuru.github.io/tech-consulting-agency/">
-  <meta property="og:title" content="Mustapha Ukizuru, technology consultant in Mexico">
-  <meta property="og:description" content="Software, cloud and AI for small businesses and schools. You work directly with me, from the first call to delivery.">
+  <meta property="og:title" content="UkiTech | Software, cloud and AI">
+  <meta property="og:description" content="Software, cloud and AI for small businesses and schools. A showcase brand designed and built by Mustapha Ukizuru.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mustaphaukizuru.github.io/tech-consulting-agency/">
-  <meta property="og:image" content="https://mustaphaukizuru.github.io/tech-consulting-agency/assets/img/work-platform.webp">
-  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+  <meta property="og:image" content="https://mustaphaukizuru.github.io/tech-consulting-agency/assets/img/work-consulthub.webp">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Bricolage.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
+  <p class="notice">UkiTech is a showcase brand, designed and built by <a href="https://mustaphaukizuru.com">Mustapha Ukizuru</a>.</p>
+  <header class="site-header on-dark">
     <div class="wrap header-in">
-      <a class="brand" href="index.html" aria-label="Mustapha Ukizuru, home">
-        <img src="assets/img/favicon.svg" alt="" width="40" height="40">
-        <span>Mustapha <b>Ukizuru</b></span>
-      </a>
+      <a class="brand" href="index.html" aria-label="UkiTech, home"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M16 8v26a16 16 0 0 0 32 0v-8" fill="none" stroke="currentColor" stroke-width="12"/><circle cx="48" cy="13" r="6.5" fill="var(--dot)"/></svg><span>UkiTech</span></a>
       <button class="menu" type="button" aria-expanded="false" aria-controls="nav"><span class="menu-label">Menu</span></button>
       <nav id="nav" aria-label="Main">
         <ul>
           <li><a href="services.html">Services</a></li>
           <li><a href="pricing.html">Pricing</a></li>
-          <li><a href="team.html">About</a></li>
+          <li><a href="team.html">Studio</a></li>
           <li><a href="blog.html">Articles</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -42,135 +38,136 @@
 
   <main id="main">
     <section class="hero">
-      <div class="wrap hero-in">
+      <div class="wrap">
         <div class="hero-text">
-          <h1>Technology that works for your business or school</h1>
-          <p class="lede">I plan it, build it and keep it running. You talk to the person who does the work.</p>
+          <h1>Software that keeps your business moving</h1>
+          <p class="lede">Web apps, cloud and AI for small businesses and schools. Built to work on an ordinary Tuesday.</p>
           <div class="actions">
-            <a class="btn btn-main" href="https://mustaphaukizuru.com/book">Book a call</a>
-            <a class="btn btn-quiet" href="#work">See my work</a>
+            <a class="btn btn-mint" href="https://mustaphaukizuru.com/book">Book a call <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="btn btn-ghost" href="services.html">See services</a>
           </div>
         </div>
-        <img class="photo" src="assets/img/photo-shop.webp" alt="A shop owner working on a laptop at the counter" width="1600" height="1280" fetchpriority="high">
+        <div class="showcase" id="work">
+          <div class="tabs" role="tablist" aria-label="Projects">
+            <button role="tab" id="tab-0" aria-controls="panel-0" aria-selected="true">Project tracking</button>
+            <button role="tab" id="tab-1" aria-controls="panel-1" aria-selected="false" tabindex="-1">Sales pipeline</button>
+            <button role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">School IT</button>
+            <button role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">Website and store</button>
+          </div>
+          <div class="panel" role="tabpanel" id="panel-0" aria-labelledby="tab-0">
+            <a class="window" href="https://mustaphaukizuru.github.io/tech-consulting-tool/" aria-label="ConsultHub: Open the demo"><span class="bar"><i></i><i></i><i></i></span><img src="assets/img/work-consulthub.webp" alt="ConsultHub on screen" width="1440" height="900" fetchpriority="high"></a>
+            <div class="panel-text">
+              <h2>ConsultHub</h2>
+              <p>Clients, projects, tasks and billable hours in one place.</p>
+              <p class="stack">Spring Boot, React, PostgreSQL</p>
+              <a class="more" href="https://mustaphaukizuru.github.io/tech-consulting-tool/">Open the demo <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </div>
+          <div class="panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" hidden>
+            <a class="window" href="https://mustaphaukizuru.github.io/crm-mini-app/" aria-label="CRM Mini App: Open the demo"><span class="bar"><i></i><i></i><i></i></span><img src="assets/img/work-crm.webp" alt="CRM Mini App on screen" width="1440" height="900" loading="lazy"></a>
+            <div class="panel-text">
+              <h2>CRM Mini App</h2>
+              <p>Contacts, deals and an email log behind a login.</p>
+              <p class="stack">Django REST, React</p>
+              <a class="more" href="https://mustaphaukizuru.github.io/crm-mini-app/">Open the demo <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </div>
+          <div class="panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+            <a class="window" href="https://mustaphaukizuru.github.io/school-it-dashboard/" aria-label="School IT Dashboard: Open the demo"><span class="bar"><i></i><i></i><i></i></span><img src="assets/img/work-it.webp" alt="School IT Dashboard on screen" width="1440" height="900" loading="lazy"></a>
+            <div class="panel-text">
+              <h2>School IT Dashboard</h2>
+              <p>Devices, support tickets and uptime for a school IT team.</p>
+              <p class="stack">Django REST, React</p>
+              <a class="more" href="https://mustaphaukizuru.github.io/school-it-dashboard/">Open the demo <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </div>
+          <div class="panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+            <a class="window" href="https://mustaphaukizuru.com" aria-label="mustaphaukizuru.com: Visit the site"><span class="bar"><i></i><i></i><i></i></span><img src="assets/img/work-platform.webp" alt="mustaphaukizuru.com on screen" width="1440" height="900" loading="lazy"></a>
+            <div class="panel-text">
+              <h2>mustaphaukizuru.com</h2>
+              <p>A website, store, booking system and client portal, in English and Spanish.</p>
+              <p class="stack">React, Node.js, Prisma, MySQL</p>
+              <a class="more" href="https://mustaphaukizuru.com">Visit the site <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section>
       <div class="wrap">
         <div class="section-head">
-          <h2>Four ways I can help</h2>
-          <a class="more" href="services.html">See all services</a>
+          <h2>Four kinds of work, one project</h2>
+          <p>Each one lists its services, times and prices.</p>
         </div>
-        <div class="lines">
-          <a class="line line-violet" href="services.html#it-strategy-consulting">
-            <h3>IT Strategy</h3>
+        <div class="bento">
+          <a class="tile tile-violet" href="services.html#it-strategy-consulting">
+            <div class="art"><svg viewBox="0 0 320 130" aria-hidden="true"><path class="track" d="M20 96h70V64h80V36h130"/><path class="flow" d="M20 96h70V64h80V36h130"/><circle class="node" cx="90" cy="96" r="7"/><circle class="node" cx="170" cy="64" r="7"/><circle class="node on" cx="300" cy="36" r="9"/></svg></div>
+            <h3>IT Strategy <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
             <p>Senior advice on what to keep, cut and build next.</p>
-            <span>5 services</span>
           </a>
-          <a class="line line-gold" href="services.html#ai-automation">
-            <h3>AI and Automation</h3>
+          <a class="tile tile-gold" href="services.html#ai-automation">
+            <div class="art"><div class="chat" aria-hidden="true"><p>Do you have space on Thursday?</p><p>Yes, at 10:00 or 16:00. Which one works for you?</p><p>16:00, please.</p></div></div>
+            <h3>AI and Automation <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
             <p>Assistants and automations that take repetitive work off your team.</p>
-            <span>4 services</span>
           </a>
-          <a class="line line-azure" href="services.html#cloud-architecture-migration">
-            <h3>Cloud and Infrastructure</h3>
+          <a class="tile tile-azure" href="services.html#cloud-architecture-migration">
+            <div class="art"><svg viewBox="0 0 320 130" aria-hidden="true"><path class="track" d="M80 65h76M156 65l84-40M156 65h84M156 65l84 40"/><path class="flow" d="M80 65h76l84-40"/><rect class="box" x="24" y="41" width="56" height="48" rx="9"/><circle class="node on" cx="156" cy="65" r="9"/><rect class="box" x="240" y="8" width="56" height="32" rx="8"/><rect class="box" x="240" y="49" width="56" height="32" rx="8"/><rect class="box" x="240" y="90" width="56" height="32" rx="8"/></svg></div>
+            <h3>Cloud and Infrastructure <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
             <p>Move to the cloud safely and pay less for it.</p>
-            <span>5 services</span>
           </a>
-          <a class="line line-orchid" href="services.html#digital-product-engineering">
-            <h3>Product Engineering</h3>
+          <a class="tile tile-orchid" href="services.html#digital-product-engineering">
+            <div class="art"><div class="pipeline" aria-hidden="true"><span>Design</span><span>Build</span><span>Test</span><span>Live</span></div></div>
+            <h3>Product Engineering <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></h3>
             <p>From prototype to shipped product, kept running after launch.</p>
-            <span>6 services</span>
           </a>
         </div>
       </div>
     </section>
 
-    <section class="flush">
+    <section class="tint">
       <div class="wrap">
-        <h2>For small businesses and for schools</h2>
+        <h2>For the shop counter and the classroom</h2>
         <div class="who">
           <article>
-            <img class="photo" src="assets/img/photo-business.webp" alt="A clothing designer checking orders on a laptop" width="1200" height="800" loading="lazy">
-            <h3>Your business</h3>
+            <img class="photo" src="assets/img/photo-shop.webp" alt="A shop owner working on a laptop at the counter" width="1600" height="1280" loading="lazy">
+            <h3>Small businesses</h3>
             <p>Answer customers sooner, stop retyping data and keep your systems online.</p>
-            <a class="more" href="pricing.html">See business plans</a>
+            <a class="more" href="pricing.html">See business plans <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </article>
           <article>
             <img class="photo" src="assets/img/photo-school.webp" alt="A teacher helping students with laptops and robotics" width="1200" height="800" loading="lazy">
-            <h3>Your school</h3>
+            <h3>Schools</h3>
             <p>Take admissions online, protect family data and train the teachers who use it.</p>
-            <a class="more" href="https://mustaphaukizuru.com/schools">See what I do for schools</a>
+            <a class="more" href="https://mustaphaukizuru.com/schools">See the work for schools <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="tint" id="work">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Projects you can open and try</h2>
-          <p>The demos use invented data.</p>
-        </div>
-        <a class="work work-lead" href="https://mustaphaukizuru.com">
-          <div class="screen"><img src="assets/img/work-platform.webp" alt="mustaphaukizuru.com on screen" width="1440" height="900" loading="lazy"></div>
-          <div class="work-text">
-            <h3>mustaphaukizuru.com</h3>
-            <p>My own platform: website, store, bookings and client portal, in English and Spanish.</p>
-            <p class="stack">React, Node.js, Prisma, MySQL</p>
-            <span class="more">Visit the site</span>
-          </div>
-        </a>
-        <div class="work-grid">
-          <a class="work" href="https://mustaphaukizuru.github.io/tech-consulting-tool/">
-            <div class="screen"><img src="assets/img/work-consulthub.webp" alt="ConsultHub on screen" width="1440" height="900" loading="lazy"></div>
-            <div class="work-text">
-              <h3>ConsultHub</h3>
-              <p>Clients, projects, tasks and billable hours in one place.</p>
-              <p class="stack">Spring Boot, React, PostgreSQL</p>
-              <span class="more">Open the demo</span>
-            </div>
-          </a>
-          <a class="work" href="https://mustaphaukizuru.github.io/crm-mini-app/">
-            <div class="screen"><img src="assets/img/work-crm.webp" alt="CRM Mini App on screen" width="1440" height="900" loading="lazy"></div>
-            <div class="work-text">
-              <h3>CRM Mini App</h3>
-              <p>Contacts, deals and an email log behind a login.</p>
-              <p class="stack">Django REST, React</p>
-              <span class="more">Open the demo</span>
-            </div>
-          </a>
-          <a class="work" href="https://mustaphaukizuru.github.io/school-it-dashboard/">
-            <div class="screen"><img src="assets/img/work-it.webp" alt="School IT Dashboard on screen" width="1440" height="900" loading="lazy"></div>
-            <div class="work-text">
-              <h3>School IT Dashboard</h3>
-              <p>Devices, support tickets and uptime for a school IT team.</p>
-              <p class="stack">Django REST, React</p>
-              <span class="more">Open the demo</span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
     <section>
-      <div class="wrap about">
-        <img class="portrait" src="assets/img/portrait.webp" alt="Mustapha Ukizuru" width="960" height="960" loading="lazy">
+      <div class="wrap split">
         <div>
-          <h2>One person, from the first call to delivery</h2>
-          <p>I have worked in technology since 2020, most of it inside schools in Rwanda, Ethiopia and Mexico. I have taught the class, run the server room and sat in the leadership meeting.</p>
-          <p>That is why I explain every decision in plain words, and why the price is in writing before I start.</p>
-          <a class="more" href="team.html">Read more about me</a>
+          <h2>From first call to handover</h2>
+          <p class="lede">You always know the next step and its price.</p>
         </div>
+        <ol class="steps">
+          <li><h3>Call</h3><p>15 minutes, free. You explain the problem and we agree on the limits.</p></li>
+          <li><h3>Proposal</h3><p>One document with scope, price and dates, within 3 business days.</p></li>
+          <li><h3>Build</h3><p>An update every week, with something you can open and try.</p></li>
+          <li><h3>Handover</h3><p>Documentation, training and 30 days of support.</p></li>
+        </ol>
       </div>
     </section>
-    <section class="cta">
-      <div class="wrap cta-in">
-        <div>
-          <h2>Tell me what is not working</h2>
-          <p>A free 15-minute call, in English or Spanish. You leave with a clear next step.</p>
+    <section class="cta-wrap">
+      <div class="wrap">
+        <div class="cta">
+          <div>
+            <h2>Start with the problem</h2>
+            <p>A free 15-minute call with Mustapha, in English or Spanish.</p>
+          </div>
+          <a class="btn btn-mint" href="https://mustaphaukizuru.com/book">Book a call <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
-        <a class="btn btn-light" href="https://mustaphaukizuru.com/book">Book a call</a>
       </div>
     </section>
   </main>
@@ -178,13 +175,13 @@
   <footer class="site-footer">
     <div class="wrap footer-in">
       <div class="footer-brand">
-        <img src="assets/img/mark-reverse.svg" alt="" width="64" height="64">
-        <p><strong>Mustapha Ukizuru</strong><br>Technology consultant, fractional CTO<br>State of Mexico, and remote</p>
+        <a class="brand" href="index.html" aria-label="UkiTech, home"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M16 8v26a16 16 0 0 0 32 0v-8" fill="none" stroke="currentColor" stroke-width="12"/><circle cx="48" cy="13" r="6.5" fill="var(--dot)"/></svg><span>UkiTech</span></a>
+        <p>A showcase brand by Mustapha Ukizuru, technology consultant and fractional CTO in the State of Mexico.</p>
       </div>
       <ul aria-label="Pages">
         <li><a href="services.html">Services</a></li>
         <li><a href="pricing.html">Pricing</a></li>
-        <li><a href="team.html">About</a></li>
+        <li><a href="team.html">Studio</a></li>
         <li><a href="blog.html">Articles</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
@@ -197,7 +194,7 @@
     </div>
     <div class="wrap footer-end">
       <p>© 2026 Mustapha Ukizuru</p>
-      <p>Complexity, simplified.</p>
+      <p><a href="https://github.com/mustaphaukizuru/tech-consulting-agency">See the code</a></p>
     </div>
   </footer>
   <script src="js/main.js" defer></script>

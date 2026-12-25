@@ -34,3 +34,33 @@ form?.addEventListener('submit', (e) => {
   window.location.href = `mailto:hello@mustaphaukizuru.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
   document.getElementById('formNote').textContent = 'Your email is ready. Press send in your mail app. If nothing opened, write to hello@mustaphaukizuru.com.'
 })
+
+// Project tabs: click, or use the arrow keys
+const tabs = [...document.querySelectorAll('[role=tab]')]
+const showTab = (tab) => {
+  tabs.forEach((t) => {
+    const selected = t === tab
+    t.setAttribute('aria-selected', String(selected))
+    t.tabIndex = selected ? 0 : -1
+    document.getElementById(t.getAttribute('aria-controls')).hidden = !selected
+  })
+}
+tabs.forEach((tab, i) => {
+  tab.addEventListener('click', () => showTab(tab))
+  tab.addEventListener('keydown', (e) => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key]
+    if (!step) return
+    const next = tabs[(i + step + tabs.length) % tabs.length]
+    showTab(next)
+    next.focus()
+  })
+})
+
+// The light on each service card follows the pointer
+document.querySelectorAll('.tile').forEach((tile) => {
+  tile.addEventListener('pointermove', (e) => {
+    const box = tile.getBoundingClientRect()
+    tile.style.setProperty('--x', `${e.clientX - box.left}px`)
+    tile.style.setProperty('--y', `${e.clientY - box.top}px`)
+  })
+})
